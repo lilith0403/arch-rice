@@ -1,0 +1,11 @@
+[2025-11-08T14:22:53.052Z] [INFO] [general] Activating Cursor Browser Extension MCP Provider
+[2025-11-08T14:22:53.052Z] [INFO] [general] Initializing Playwright Browser Tools
+[2025-11-08T14:22:53.082Z] [INFO] [general] Using configuration: {"connectionType":"default"}
+[2025-11-08T14:22:53.082Z] [INFO] [general] Playwright Browser Tools initialized successfully
+[2025-11-08T14:22:53.082Z] [INFO] [general] Cursor Browser Extension MCP Provider initialized successfully
+[2025-11-08T14:22:53.082Z] [INFO] [general] Cursor Browser Extension MCP Provider registered successfully
+[2025-11-08T14:23:50.162Z] [WARN] [general] No Chrome executable found on linux. Checked paths: /usr/bin/google-chrome, /usr/bin/google-chrome-stable, /usr/bin/google-chrome-beta, /usr/bin/google-chrome-unstable, /usr/bin/chromium-browser, /usr/bin/chromium, /snap/bin/chromium, /var/lib/snapd/snap/bin/chromium, /usr/local/bin/chrome, /usr/local/bin/google-chrome
+[2025-11-08T14:23:50.164Z] [WARN] [general] No Chrome executable found on linux. Checked paths: /usr/bin/google-chrome, /usr/bin/google-chrome-stable, /usr/bin/google-chrome-beta, /usr/bin/google-chrome-unstable, /usr/bin/chromium-browser, /usr/bin/chromium, /snap/bin/chromium, /var/lib/snapd/snap/bin/chromium, /usr/local/bin/chrome, /usr/local/bin/google-chrome
+[2025-11-08T14:23:50.164Z] [WARN] [general] No Chrome executable found on linux. Checked paths: /usr/bin/google-chrome, /usr/bin/google-chrome-stable, /usr/bin/google-chrome-beta, /usr/bin/google-chrome-unstable, /usr/bin/chromium-browser, /usr/bin/chromium, /snap/bin/chromium, /var/lib/snapd/snap/bin/chromium, /usr/local/bin/chrome, /usr/local/bin/google-chrome
+[2025-11-08T14:36:44.095Z] [INFO] [general] Deactivating Cursor Browser Extension MCP Provider
+[2025-11-08T14:36:44.113Z] [INFO] [general] Playwright MCP Provider disposed

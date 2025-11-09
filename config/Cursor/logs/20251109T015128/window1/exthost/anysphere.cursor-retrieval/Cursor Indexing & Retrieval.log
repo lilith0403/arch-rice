@@ -1,0 +1,24 @@
+2025-11-09 01:51:33.441 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-11-09 01:51:33.441 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-11-09 01:51:33.441 [info] Using existing keys for an index
+2025-11-09 01:51:33.441 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-11-09 01:51:33.573 [info] Using existing keys for an index
+2025-11-09 01:51:33.573 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-11-09 01:51:33.577 [info] Starting RepoIndexWatcher for repo: 98b6eacc-1b24-418c-a02e-2c627ac70aef, owner: auth0|user_01K33VZR5587ZXQ8E9HJ47EMXC
+2025-11-09 01:51:33.577 [info] Setting global status from status tracker: synced
+2025-11-09 01:51:33.577 [info] Doing a startup handshake.
+2025-11-09 01:51:33.621 [info] Finished computing merkle tree in 18.872564999999668 ms.
+2025-11-09 01:51:33.622 [info] Doing the initial handshake with hash: 0b8556330b6275aef93e71a6209974c1e1ea47add635d2f275fd66c1f6522293
+2025-11-09 01:51:33.628 [info] Computed simhash vector of length: 256
+2025-11-09 01:51:33.628 [info] Path key hash: dcbb9c601f001e7218fec472b388c6c64a140ebc66a7fca237945cb7f7f5a568
+2025-11-09 01:51:33.628 [info] Handshake start
+2025-11-09 01:51:34.286 [info] Handshake timing: 660.456392, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"b6954772-d3c1-4909-a664-ce6b57dad08a","status":"STATUS_UP_TO_DATE","copyTaskHandle":""}]}
+2025-11-09 01:51:34.286 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"b6954772-d3c1-4909-a664-ce6b57dad08a","status":"STATUS_UP_TO_DATE","copyTaskHandle":""}]}
+2025-11-09 01:51:34.287 [info] Starting fast remote sync.
+2025-11-09 01:51:34.289 [info] Total num embeddable files: 509
+2025-11-09 01:51:34.296 [info] Root hash: 0b8556330b6275aef93e71a6209974c1e1ea47add635d2f275fd66c1f6522293
+2025-11-09 01:51:34.297 [info] Finishing sync (hasUpdates: false, isErr: false)
+2025-11-09 01:51:34.469 [info] Finished indexing repository.
+2025-11-09 01:51:34.469 [info] Indexing job successfully done or aborted.
+2025-11-09 01:51:46.294 [info] multiCodebaseIndexingJob dispose
+2025-11-09 01:51:46.294 [info] Aborting indexing job.

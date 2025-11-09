@@ -1,0 +1,33 @@
+[2025-Nov-08 20:53:47.189 -03:00][13748:13748][info ] Logging initialized
+[2025-Nov-08 20:53:47.189 -03:00][13748:13748][info ] Initializing krisp SDK...
+[2025-Nov-08 20:53:47.189 -03:00][13748:13748][info ] DoKrispInitialize
+[2025-Nov-08 20:53:47.505 -03:00][13748:13748][info ] LoadDynamicKrisp
+[2025-Nov-08 20:53:47.505 -03:00][13748:13748][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Nov-08 20:53:47.505 -03:00][13748:13748][info ] Initializing Krisp SDK in PID 13748, addr 0x7fdc7a05cf90
+[2025-Nov-08 20:53:47.505 -03:00][13748:13748][info ] Initialized Krisp SDK successfully
+[2025-Nov-08 20:53:47.505 -03:00][13748:13748][info ] Krisp SDK initialized
+[2025-Nov-08 20:55:22.775 -03:00][13748:13785][info ] KrispNCSetup: sampleRate = 8000, duration = 10
+[2025-Nov-08 20:55:22.775 -03:00][13748:13785][info ] Setting Krisp model: small_NC_8k
+[2025-Nov-08 20:55:22.831 -03:00][13748:13785][info ] KrispNCReset
+[2025-Nov-08 20:55:22.831 -03:00][13748:13785][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Nov-08 20:55:22.831 -03:00][13748:13785][info ] Setting Krisp model: full_NC
+[2025-Nov-08 20:55:26.595 -03:00][13748:13785][info ] KrispNCReset
+[2025-Nov-08 20:55:26.595 -03:00][13748:13785][info ] KrispNCSetup: sampleRate = 8000, duration = 10
+[2025-Nov-08 20:55:26.595 -03:00][13748:13785][info ] Setting Krisp model: small_NC_8k
+[2025-Nov-08 21:01:06.935 -03:00][13748:13785][info ] KrispNCReset
+[2025-Nov-08 21:01:06.935 -03:00][13748:13785][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Nov-08 21:01:06.935 -03:00][13748:13785][info ] Setting Krisp model: full_NC
+[2025-Nov-08 21:05:17.549 -03:00][13748:13785][info ] KrispNCReset
+[2025-Nov-08 21:05:17.549 -03:00][13748:13785][info ] KrispNCSetup: sampleRate = 8000, duration = 10
+[2025-Nov-08 21:05:17.549 -03:00][13748:13785][info ] Setting Krisp model: small_NC_8k
+[2025-Nov-08 21:05:17.639 -03:00][13748:13785][info ] KrispNCReset
+[2025-Nov-08 21:05:17.639 -03:00][13748:13785][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Nov-08 21:05:17.639 -03:00][13748:13785][info ] Setting Krisp model: full_NC
+[2025-Nov-08 21:05:18.535 -03:00][13748:13785][info ] KrispNCReset
+[2025-Nov-08 21:05:18.535 -03:00][13748:13785][info ] KrispNCSetup: sampleRate = 8000, duration = 10
+[2025-Nov-08 21:05:18.535 -03:00][13748:13785][info ] Setting Krisp model: small_NC_8k
+[2025-Nov-08 21:06:12.812 -03:00][13748:13785][info ] KrispNCReset
+[2025-Nov-08 21:06:12.812 -03:00][13748:13785][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Nov-08 21:06:12.812 -03:00][13748:13785][info ] Setting Krisp model: full_NC
+[2025-Nov-08 21:06:12.827 -03:00][13748:13785][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Nov-08 21:17:46.994 -03:00][13748:13778][info ] KrispVADReset

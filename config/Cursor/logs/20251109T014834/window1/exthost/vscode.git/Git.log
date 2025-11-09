@@ -1,0 +1,51 @@
+2025-11-09 01:48:40.488 [info] [main] Log level: Info
+2025-11-09 01:48:40.488 [info] [main] Validating found git in: "git"
+2025-11-09 01:48:40.488 [info] [main] Using git "2.51.2" from "git"
+2025-11-09 01:48:40.488 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-09 01:48:40.488 [info] > git rev-parse --show-toplevel [5ms]
+2025-11-09 01:48:40.488 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [34ms]
+2025-11-09 01:48:40.488 [info] [Model][openRepository] Opened repository: /home/nisio/Repos/backend.fork
+2025-11-09 01:48:40.488 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-09 01:48:40.488 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-09 01:48:40.499 [info] > git config --get commit.template [5ms]
+2025-11-09 01:48:40.546 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2025-11-09 01:48:40.552 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/nisio/Repos/backend.fork/.git/refs/remotes/origin/main'
+2025-11-09 01:48:40.556 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-11-09 01:48:41.859 [info] > git status -z -uall [1297ms]
+2025-11-09 01:48:41.860 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1292ms]
+2025-11-09 01:48:41.950 [info] > git check-ignore -v -z --stdin [55ms]
+2025-11-09 01:48:41.951 [info] > git config --get remote.origin.url [35ms]
+2025-11-09 01:48:41.951 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [66ms]
+2025-11-09 01:48:41.985 [info] > git config --get --local branch.main.vscode-merge-base [27ms]
+2025-11-09 01:48:41.985 [warning] [Git][config] git config failed: Failed to execute git
+2025-11-09 01:48:41.991 [info] > git config --get commit.template [43ms]
+2025-11-09 01:48:42.009 [info] > git rev-parse --show-toplevel [5ms]
+2025-11-09 01:48:42.010 [info] > git rev-parse --show-toplevel [13ms]
+2025-11-09 01:48:42.010 [info] > git reflog main --grep-reflog=branch: Created from *. [19ms]
+2025-11-09 01:48:42.038 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [22ms]
+2025-11-09 01:48:42.050 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [6ms]
+2025-11-09 01:48:42.057 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [31ms]
+2025-11-09 01:48:42.064 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/nisio/Repos/backend.fork/.git/refs/remotes/origin/main'
+2025-11-09 01:48:42.068 [info] > git config --add --local branch.main.vscode-merge-base origin/main [12ms]
+2025-11-09 01:48:42.076 [info] > git rev-parse refs/remotes/origin/main [12ms]
+2025-11-09 01:48:42.093 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [11ms]
+2025-11-09 01:48:42.100 [info] > git config --get commit.template [24ms]
+2025-11-09 01:48:42.116 [info] > git config --get --local branch.main.vscode-merge-base [16ms]
+2025-11-09 01:48:42.158 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [21ms]
+2025-11-09 01:48:42.165 [info] > git rev-parse --abbrev-ref HEAD [49ms]
+2025-11-09 01:48:42.165 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [59ms]
+2025-11-09 01:48:42.169 [info] > git merge-base refs/heads/main refs/remotes/origin/main [4ms]
+2025-11-09 01:48:42.175 [info] > git rev-parse --abbrev-ref HEAD [18ms]
+2025-11-09 01:48:42.175 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [24ms]
+2025-11-09 01:48:42.175 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [31ms]
+2025-11-09 01:48:42.183 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/nisio/Repos/backend.fork/.git/refs/remotes/origin/main'
+2025-11-09 01:48:42.183 [info] > git diff --name-status -z --diff-filter=ADMR 857c7b0a585147929595ac6841ea91814a936e30...refs/remotes/origin/main [8ms]
+2025-11-09 01:48:42.185 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-09 01:48:42.201 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-09 01:48:42.211 [info] > git status -z -uall [20ms]
+2025-11-09 01:48:42.319 [info] > git remote get-url --push origin [7ms]
+2025-11-09 01:48:42.680 [info] > git rev-parse --show-toplevel [30ms]
+2025-11-09 01:48:42.680 [info] > git rev-parse --show-toplevel [40ms]
+2025-11-09 01:48:50.375 [info] > git config --global user.name [4ms]
+2025-11-09 01:48:50.405 [info] > git config --global user.email [4ms]
+2025-11-09 01:48:50.406 [info] [main] Stored git author name in global state:  <>

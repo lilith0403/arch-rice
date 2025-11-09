@@ -1,0 +1,37 @@
+2025/11/09-01:55:07.790 2943 Reusing MANIFEST /home/nisio/.config/teams-for-linux/Partitions/teams-4-linux/IndexedDB/https_teams.microsoft.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/11/09-01:55:07.790 2943 Recovering log #163
+2025/11/09-01:55:07.834 2943 Reusing old log /home/nisio/.config/teams-for-linux/Partitions/teams-4-linux/IndexedDB/https_teams.microsoft.com_0.indexeddb.leveldb/000163.log 
+2025/11/09-01:55:18.604 2943 Level-0 table #179: started
+2025/11/09-01:55:18.686 2943 Level-0 table #179: 1489120 bytes OK
+2025/11/09-01:55:18.723 2943 Delete type=0 #163
+2025/11/09-01:55:21.687 2942 Compacting 1@0 + 3@1 files
+2025/11/09-01:55:21.762 2942 Generated table #180@0: 6486 keys, 2151475 bytes
+2025/11/09-01:55:21.855 2942 Generated table #181@0: 6828 keys, 2142708 bytes
+2025/11/09-01:55:21.939 2942 Generated table #182@0: 15435 keys, 1696877 bytes
+2025/11/09-01:55:21.939 2942 Compacted 1@0 + 3@1 files => 5991060 bytes
+2025/11/09-01:55:21.967 2942 compacted to: files[ 0 3 8 0 0 0 0 ]
+2025/11/09-01:55:21.967 2942 Delete type=2 #166
+2025/11/09-01:55:21.967 2942 Delete type=2 #179
+2025/11/09-01:55:21.967 2942 Delete type=2 #168
+2025/11/09-01:55:21.967 2942 Delete type=2 #167
+2025/11/09-01:55:35.025 2943 Compacting 1@1 + 8@2 files
+2025/11/09-01:55:35.151 2943 Generated table #183@1: 4984 keys, 2142396 bytes
+2025/11/09-01:55:35.277 2943 Generated table #184@1: 10319 keys, 2159414 bytes
+2025/11/09-01:55:35.450 2943 Generated table #185@1: 1874 keys, 2144799 bytes
+2025/11/09-01:55:35.585 2943 Generated table #186@1: 1410 keys, 2137133 bytes
+2025/11/09-01:55:35.719 2943 Generated table #187@1: 18654 keys, 2208880 bytes
+2025/11/09-01:55:35.803 2943 Generated table #188@1: 3830 keys, 2146292 bytes
+2025/11/09-01:55:35.895 2943 Generated table #189@1: 8848 keys, 2155262 bytes
+2025/11/09-01:55:36.012 2943 Generated table #190@1: 1881 keys, 2144517 bytes
+2025/11/09-01:55:36.078 2943 Generated table #191@1: 678 keys, 868633 bytes
+2025/11/09-01:55:36.078 2943 Compacted 1@1 + 8@2 files => 18107326 bytes
+2025/11/09-01:55:36.146 2943 compacted to: files[ 0 2 9 0 0 0 0 ]
+2025/11/09-01:55:36.146 2943 Delete type=2 #173
+2025/11/09-01:55:36.146 2943 Delete type=2 #175
+2025/11/09-01:55:36.146 2943 Delete type=2 #170
+2025/11/09-01:55:36.146 2943 Delete type=2 #169
+2025/11/09-01:55:36.147 2943 Delete type=2 #171
+2025/11/09-01:55:36.147 2943 Delete type=2 #180
+2025/11/09-01:55:36.147 2943 Delete type=2 #176
+2025/11/09-01:55:36.147 2943 Delete type=2 #174
+2025/11/09-01:55:36.147 2943 Delete type=2 #172

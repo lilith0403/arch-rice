@@ -1,0 +1,51 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/config.schema.json",
+  
+  // Cor principal para os títulos (OS, CPU, Kernel, etc.)
+  "display": {
+    "color": "#cba6f7"
+  },
+
+  // Configuração do logo
+  "logo": {
+    "type": "auto",
+    "source": "~/.config/fastfetch/ascii-art.txt",
+    
+    // CORREÇÃO: "color" agora é um objeto
+    // Isso mapeia as cores do logo ASCII.
+    // Ao definir de 1 a 6 para a mesma cor,
+    // forçamos o logo inteiro a ficar roxo.
+    "color": {
+      "1": "#cba6f7",
+      "2": "#cba6f7",
+      "3": "#cba6f7",
+      "4": "#cba6f7",
+      "5": "#cba6f7",
+      "6": "#cba6f7"
+    }
+  },
+
+  // Módulos
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "theme",
+    "icons",
+    "font",
+    "cpu",
+    "gpu",
+    "memory",
+    "disk",
+    "localip",
+    "colors"
+  ]
+}

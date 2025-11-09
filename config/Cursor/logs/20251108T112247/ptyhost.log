@@ -1,0 +1,1 @@
+2025-11-08 11:24:37.629 [error] Failed to set sticky bit on /tmp/nisio-cursor-zsh: Error: ENOENT: no such file or directory, chmod '/tmp/nisio-cursor-zsh'

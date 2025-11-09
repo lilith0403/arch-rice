@@ -1,0 +1,352 @@
+2025-11-08 11:22:49.327 [warning] Missing property "alwaysKeepComposerInBound" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.327 [warning] Missing property "location2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.328 [warning] Missing property "hasMigratedChatLocation" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.328 [warning] Missing property "hasMigratedComposerGlobalConfigsToModeSpecificConfigs" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.329 [warning] Missing property "hasMigratedToAgentIsCmdI" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.329 [warning] Missing property "hasMigratedToBgIsCmdE2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.329 [warning] Missing property "hasMigratedToDefaultAutoRun" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.329 [warning] Missing property "defaultCapabilities" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.329 [warning] Missing property "autoApplyFilesOutsideContext" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.330 [warning] Missing property "defaultMode2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.330 [warning] Missing property "useCliAgentBackendDev" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.330 [warning] Missing property "useYoloMode" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.330 [warning] Missing property "yoloPrompt" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.330 [warning] Missing property "yoloCommandAllowlist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.330 [warning] Missing property "yoloCommandDenylist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.330 [warning] Missing property "yoloMcpToolsDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.331 [warning] Missing property "doNotShowYoloModeWarningAgain" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.331 [warning] Missing property "doNotShowFullYoloModeWarningAgain" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.331 [warning] Missing property "selectedFakeStreamerId" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.331 [warning] Missing property "yoloDeleteFileDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.331 [warning] Missing property "yoloDotFilesDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.331 [warning] Missing property "yoloOutsideWorkspaceDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.331 [warning] Missing property "yoloEnableRunEverything" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.332 [warning] Missing property "isWebSearchToolEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.332 [warning] Missing property "isWebSearchToolEnabled2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.332 [warning] Missing property "isWebSearchToolEnabled3" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.332 [warning] Missing property "autoAcceptWebSearchTool" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.332 [warning] Missing property "backgroundComposerEnv" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.332 [warning] Missing property "areSearchToolsEnabledForAskMode" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.332 [warning] Missing property "useLegacyTerminalTool" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.333 [warning] Missing property "modes4" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.333 [warning] Missing property "codeBlockDisplayPreference" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.333 [warning] Missing property "thinkingLevel" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.333 [warning] Missing property "composerMigrationVersion" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.333 [warning] Missing property "mcpServers" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.333 [warning] Missing property "mcpDisabledTools" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.333 [warning] Missing property "availableDefaultModels2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.333 [warning] Missing property "backgroundComposerState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.334 [warning] Missing property "dialogDontAskAgainPreferences" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.334 [warning] Missing property "cursorIgnore" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.334 [warning] Missing property "teamAdminSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.334 [warning] Missing property "shouldShowViewZoneWhenPreviewBoxIsClipped6" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.334 [warning] Missing property "cppModelsState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.334 [warning] Missing property "aiSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.334 [warning] Missing property "authenticationSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.334 [warning] Missing property "websiteUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.335 [warning] Missing property "backendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.335 [warning] Missing property "authClientId" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.335 [warning] Missing property "authDomain" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.335 [warning] Missing property "repoBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.335 [warning] Missing property "telemBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.335 [warning] Missing property "cmdkBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.335 [warning] Missing property "geoCppBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.336 [warning] Missing property "cppConfigBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.336 [warning] Missing property "bcProxyUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.336 [warning] Missing property "credentialsDisplayName" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.336 [warning] Missing property "cmdLineHookState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.336 [warning] Missing property "shouldOnlyImportOnAccept" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.336 [warning] Missing property "cppAutoImportDecorationStyle" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.336 [warning] Missing property "newUserData" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.336 [warning] Missing property "azureState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.337 [warning] Missing property "personalDocs" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.337 [warning] Missing property "cppInCmdF" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.337 [warning] Missing property "cppTriggerInComments" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.337 [warning] Missing property "cppShowWhitespaceOnlyChanges" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.337 [warning] Missing property "cppConfig" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.337 [warning] Missing property "indexRepository" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.337 [warning] Missing property "haveNotImportedFromVSC" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.337 [warning] Missing property "shouldAutoParseCmdKLinks" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.338 [warning] Missing property "autoCreateNewChatAfterTimeout" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.338 [warning] Missing property "isFileSyncClientEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.338 [warning] Missing property "membershipType" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.338 [warning] Missing property "fastApplyModelType" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.338 [warning] Missing property "explicitlyEnableSemanticSearch" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.338 [warning] Missing property "backgroundComposerEnv" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.338 [warning] Missing property "preferredEmbeddingModel" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.339 [warning] Missing property "oneTimeSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.339 [warning] Missing property "eligibleForSnippetLearning" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.339 [warning] Missing property "goneThroughCodeSnippetOnboarding" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.339 [warning] Missing property "goneThroughCodeSnippetChangeManagement" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.339 [warning] Missing property "isRcpServerEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.339 [warning] Missing property "hasResetModelOnce" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.339 [warning] Missing property "rpcFileLoggerEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.340 [warning] Missing property "rpcFileLoggerFolder" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:49.340 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-toolsai.datawrangler' wants API proposal 'debugFocus' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-08 11:22:49.340 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.vscode-copilot-data-analysis' wants API proposal 'chatVariableResolver' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-08 11:22:49.340 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.python' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-08 11:22:49.340 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-python-envs' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-08 11:22:49.340 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'chatReadonlyPromptReference' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-08 11:22:49.340 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-azuretools.vscode-azure-github-copilot' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-08 11:22:49.341 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'vscjava.vscode-java-pack' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-08 11:22:49.341 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'chatParticipant' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-08 11:22:49.341 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'languageModels' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-08 11:22:49.829 [info] Started local extension host with pid 36597.
+2025-11-08 11:22:50.132 [info] Started initializing default profile extensions in extensions installation folder. file:///home/nisio/.cursor/extensions
+2025-11-08 11:22:50.516 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/nisio/.cursor/extensions
+2025-11-08 11:22:50.990 [info] [LocalProcessExtensionHost] getDefaultShell result: /usr/bin/zsh
+2025-11-08 11:22:51.031 [info] [LocalProcessExtensionHost] Final userTerminalHint: /usr/bin/zsh
+2025-11-08 11:22:51.581 [warning] Missing property "cppHasLoadedConfigFromCopilot" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-08 11:22:52.206 [info] [Debug] Registered command palette action: debug.getApplicationProperty
+2025-11-08 11:22:52.206 [info] [Debug] Registered command palette action: debug.logComposer
+2025-11-08 11:22:52.207 [info] [Debug] Registered command palette action: debug.getContextKeyValue
+2025-11-08 11:22:52.249 [info] [Cursor Proclist Polling] Feature disabled by config
+2025-11-08 11:22:53.849 [info] [perf] Render performance baseline is 22ms
+2025-11-08 11:22:54.158 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:4989:400502)
+    at async Object.getEmail (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:590:71571)
+    at async hho.getEmailAndSignUpType (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7425:36101) [unauthenticated] Error
+2025-11-08 11:22:54.165 [error] Error fetching user privacy mode: [unauthenticated] Error
+2025-11-08 11:22:54.170 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:4989:400502)
+    at async Object.getUserPrivacyMode (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:590:71571)
+    at async hho.fetchUserPrivacyMode (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7425:11636)
+    at async hho.refreshPrivacyMode (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7425:11295) [unauthenticated] Error
+2025-11-08 11:22:54.230 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:4989:400502)
+    at async Object.getEmail (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:590:71571)
+    at async hho.getEmailAndSignUpType (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7425:36101) [unauthenticated] Error
+2025-11-08 11:22:54.237 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:4989:400502)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:590:71571)
+    at async ojr.performDefaultModelRequest (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:5607:7720) [unauthenticated] Error
+2025-11-08 11:22:54.238 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:4989:400502)
+    at async Object.availableDocs (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:590:71571)
+    at async ojr.availableDocs (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:5607:4892)
+    at async vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7571:70552 [unauthenticated] Error
+2025-11-08 11:22:54.238 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:4989:400502)
+    at async Object.availableDocs (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:590:71571)
+    at async ojr.availableDocs (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:5607:4892)
+    at async Object.fn (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:4675:95019) [unauthenticated] Error
+2025-11-08 11:22:54.238 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:4989:400502)
+    at async Object.getEmail (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:590:71571)
+    at async hho.getEmailAndSignUpType (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7425:36101) [unauthenticated] Error
+2025-11-08 11:22:54.289 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:4989:400502)
+    at async Object.availableModels (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:590:71571)
+    at async Dvo.keepCppModelStateUpdated (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7541:16023)
+    at async Dvo.loadCppConfigIncludingHandlingProAccess (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7549:1259) [unauthenticated] Error
+2025-11-08 11:22:54.417 [info] Starting polling for manual login link
+2025-11-08 11:22:54.620 [info] Manual login polling iteration
+2025-11-08 11:22:54.818 [info] Manual login polling iteration
+2025-11-08 11:22:55.018 [info] Manual login polling iteration
+2025-11-08 11:22:55.220 [info] Manual login polling iteration
+2025-11-08 11:22:55.418 [info] Manual login polling iteration
+2025-11-08 11:22:55.618 [info] Manual login polling iteration
+2025-11-08 11:22:55.818 [info] Manual login polling iteration
+2025-11-08 11:22:56.018 [info] Manual login polling iteration
+2025-11-08 11:22:56.218 [info] Manual login polling iteration
+2025-11-08 11:22:56.418 [info] Manual login polling iteration
+2025-11-08 11:22:56.619 [info] Manual login polling iteration
+2025-11-08 11:22:56.818 [info] Manual login polling iteration
+2025-11-08 11:22:57.018 [info] Manual login polling iteration
+2025-11-08 11:22:57.219 [info] Manual login polling iteration
+2025-11-08 11:22:57.418 [info] Manual login polling iteration
+2025-11-08 11:22:57.618 [info] Manual login polling iteration
+2025-11-08 11:22:57.818 [info] Manual login polling iteration
+2025-11-08 11:22:58.018 [info] Manual login polling iteration
+2025-11-08 11:22:58.218 [info] Manual login polling iteration
+2025-11-08 11:22:58.419 [info] Manual login polling iteration
+2025-11-08 11:22:58.618 [info] Manual login polling iteration
+2025-11-08 11:22:58.818 [info] Manual login polling iteration
+2025-11-08 11:22:59.018 [info] Manual login polling iteration
+2025-11-08 11:22:59.218 [info] Manual login polling iteration
+2025-11-08 11:22:59.418 [info] Manual login polling iteration
+2025-11-08 11:22:59.618 [info] Manual login polling iteration
+2025-11-08 11:22:59.818 [info] Manual login polling iteration
+2025-11-08 11:23:00.018 [info] Manual login polling iteration
+2025-11-08 11:23:00.219 [info] Manual login polling iteration
+2025-11-08 11:23:00.418 [info] Manual login polling iteration
+2025-11-08 11:23:00.618 [info] Manual login polling iteration
+2025-11-08 11:23:00.818 [info] Manual login polling iteration
+2025-11-08 11:23:01.018 [info] Manual login polling iteration
+2025-11-08 11:23:01.105 [info] Starting polling for manual login link
+2025-11-08 11:23:01.305 [info] Manual login polling iteration
+2025-11-08 11:23:01.507 [info] Manual login polling iteration
+2025-11-08 11:23:01.712 [info] Manual login polling iteration
+2025-11-08 11:23:01.905 [info] Manual login polling iteration
+2025-11-08 11:23:02.105 [info] Manual login polling iteration
+2025-11-08 11:23:02.306 [info] Manual login polling iteration
+2025-11-08 11:23:02.506 [info] Manual login polling iteration
+2025-11-08 11:23:02.706 [info] Manual login polling iteration
+2025-11-08 11:23:02.914 [info] Manual login polling iteration
+2025-11-08 11:23:03.105 [info] Manual login polling iteration
+2025-11-08 11:23:03.308 [info] Manual login polling iteration
+2025-11-08 11:23:03.505 [info] Manual login polling iteration
+2025-11-08 11:23:03.705 [info] Manual login polling iteration
+2025-11-08 11:23:03.905 [info] Manual login polling iteration
+2025-11-08 11:23:04.105 [info] Manual login polling iteration
+2025-11-08 11:23:04.305 [info] Manual login polling iteration
+2025-11-08 11:23:04.505 [info] Manual login polling iteration
+2025-11-08 11:23:04.706 [info] Manual login polling iteration
+2025-11-08 11:23:04.905 [info] Manual login polling iteration
+2025-11-08 11:23:05.106 [info] Manual login polling iteration
+2025-11-08 11:23:05.305 [info] Manual login polling iteration
+2025-11-08 11:23:05.506 [info] Manual login polling iteration
+2025-11-08 11:23:05.706 [info] Manual login polling iteration
+2025-11-08 11:23:05.906 [info] Manual login polling iteration
+2025-11-08 11:23:06.106 [info] Manual login polling iteration
+2025-11-08 11:23:06.305 [info] Manual login polling iteration
+2025-11-08 11:23:06.505 [info] Manual login polling iteration
+2025-11-08 11:23:06.706 [info] Manual login polling iteration
+2025-11-08 11:23:06.906 [info] Manual login polling iteration
+2025-11-08 11:23:07.106 [info] Manual login polling iteration
+2025-11-08 11:23:07.305 [info] Manual login polling iteration
+2025-11-08 11:23:07.506 [info] Manual login polling iteration
+2025-11-08 11:23:07.706 [info] Manual login polling iteration
+2025-11-08 11:23:07.905 [info] Manual login polling iteration
+2025-11-08 11:23:08.106 [info] Manual login polling iteration
+2025-11-08 11:23:08.306 [info] Manual login polling iteration
+2025-11-08 11:23:08.506 [info] Manual login polling iteration
+2025-11-08 11:23:08.705 [info] Manual login polling iteration
+2025-11-08 11:23:08.906 [info] Manual login polling iteration
+2025-11-08 11:23:09.106 [info] Manual login polling iteration
+2025-11-08 11:23:09.305 [info] Manual login polling iteration
+2025-11-08 11:23:09.506 [info] Manual login polling iteration
+2025-11-08 11:23:09.706 [info] Manual login polling iteration
+2025-11-08 11:23:09.906 [info] Manual login polling iteration
+2025-11-08 11:23:10.106 [info] Manual login polling iteration
+2025-11-08 11:23:10.305 [info] Manual login polling iteration
+2025-11-08 11:23:10.506 [info] Manual login polling iteration
+2025-11-08 11:23:10.706 [info] Manual login polling iteration
+2025-11-08 11:23:10.905 [info] Manual login polling iteration
+2025-11-08 11:23:11.106 [info] Manual login polling iteration
+2025-11-08 11:23:11.306 [info] Manual login polling iteration
+2025-11-08 11:23:11.506 [info] Manual login polling iteration
+2025-11-08 11:23:11.706 [info] Manual login polling iteration
+2025-11-08 11:23:11.905 [info] Manual login polling iteration
+2025-11-08 11:23:12.106 [info] Manual login polling iteration
+2025-11-08 11:23:12.305 [info] Manual login polling iteration
+2025-11-08 11:23:12.505 [info] Manual login polling iteration
+2025-11-08 11:23:12.706 [info] Manual login polling iteration
+2025-11-08 11:23:12.910 [info] Manual login polling iteration
+2025-11-08 11:23:13.105 [info] Manual login polling iteration
+2025-11-08 11:23:13.305 [info] Manual login polling iteration
+2025-11-08 11:23:13.505 [info] Manual login polling iteration
+2025-11-08 11:23:13.705 [info] Manual login polling iteration
+2025-11-08 11:23:13.905 [info] Manual login polling iteration
+2025-11-08 11:23:14.105 [info] Manual login polling iteration
+2025-11-08 11:23:14.306 [info] Manual login polling iteration
+2025-11-08 11:23:14.505 [info] Manual login polling iteration
+2025-11-08 11:23:14.705 [info] Manual login polling iteration
+2025-11-08 11:23:14.905 [info] Manual login polling iteration
+2025-11-08 11:23:15.106 [info] Manual login polling iteration
+2025-11-08 11:23:15.305 [info] Manual login polling iteration
+2025-11-08 11:23:15.505 [info] Manual login polling iteration
+2025-11-08 11:23:15.706 [info] Manual login polling iteration
+2025-11-08 11:23:15.906 [info] Manual login polling iteration
+2025-11-08 11:23:16.105 [info] Manual login polling iteration
+2025-11-08 11:23:16.305 [info] Manual login polling iteration
+2025-11-08 11:23:16.505 [info] Manual login polling iteration
+2025-11-08 11:23:16.706 [info] Manual login polling iteration
+2025-11-08 11:23:16.905 [info] Manual login polling iteration
+2025-11-08 11:23:17.106 [info] Manual login polling iteration
+2025-11-08 11:23:17.306 [info] Manual login polling iteration
+2025-11-08 11:23:17.505 [info] Manual login polling iteration
+2025-11-08 11:23:17.705 [info] Manual login polling iteration
+2025-11-08 11:23:17.908 [info] Manual login polling iteration
+2025-11-08 11:23:18.106 [info] Manual login polling iteration
+2025-11-08 11:23:18.306 [info] Manual login polling iteration
+2025-11-08 11:23:18.506 [info] Manual login polling iteration
+2025-11-08 11:23:18.707 [info] Manual login polling iteration
+2025-11-08 11:23:18.907 [info] Manual login polling iteration
+2025-11-08 11:23:19.108 [info] Manual login polling iteration
+2025-11-08 11:23:19.307 [info] Manual login polling iteration
+2025-11-08 11:23:19.505 [info] Manual login polling iteration
+2025-11-08 11:23:19.706 [info] Manual login polling iteration
+2025-11-08 11:23:19.906 [info] Manual login polling iteration
+2025-11-08 11:23:20.106 [info] Manual login polling iteration
+2025-11-08 11:23:20.305 [info] Manual login polling iteration
+2025-11-08 11:23:20.505 [info] Manual login polling iteration
+2025-11-08 11:23:20.705 [info] Manual login polling iteration
+2025-11-08 11:23:20.906 [info] Manual login polling iteration
+2025-11-08 11:23:21.106 [info] Manual login polling iteration
+2025-11-08 11:23:21.305 [info] Manual login polling iteration
+2025-11-08 11:23:21.505 [info] Manual login polling iteration
+2025-11-08 11:23:21.705 [info] Manual login polling iteration
+2025-11-08 11:23:21.906 [info] Manual login polling iteration
+2025-11-08 11:23:22.106 [info] Manual login polling iteration
+2025-11-08 11:23:22.305 [info] Manual login polling iteration
+2025-11-08 11:23:22.505 [info] Manual login polling iteration
+2025-11-08 11:23:22.705 [info] Manual login polling iteration
+2025-11-08 11:23:22.906 [info] Manual login polling iteration
+2025-11-08 11:23:23.106 [info] Manual login polling iteration
+2025-11-08 11:23:23.305 [info] Manual login polling iteration
+2025-11-08 11:23:23.506 [info] Manual login polling iteration
+2025-11-08 11:23:23.706 [info] Manual login polling iteration
+2025-11-08 11:23:23.905 [info] Manual login polling iteration
+2025-11-08 11:23:24.105 [info] Manual login polling iteration
+2025-11-08 11:23:24.305 [info] Manual login polling iteration
+2025-11-08 11:23:24.506 [info] Manual login polling iteration
+2025-11-08 11:23:24.706 [info] Manual login polling iteration
+2025-11-08 11:23:24.905 [info] Manual login polling iteration
+2025-11-08 11:23:25.106 [info] Manual login polling iteration
+2025-11-08 11:23:25.305 [info] Manual login polling iteration
+2025-11-08 11:23:25.506 [info] Manual login polling iteration
+2025-11-08 11:23:25.706 [info] Manual login polling iteration
+2025-11-08 11:23:25.906 [info] Manual login polling iteration
+2025-11-08 11:23:26.108 [info] Manual login polling iteration
+2025-11-08 11:23:26.305 [info] Manual login polling iteration
+2025-11-08 11:23:26.505 [info] Manual login polling iteration
+2025-11-08 11:23:26.706 [info] Manual login polling iteration
+2025-11-08 11:23:26.905 [info] Manual login polling iteration
+2025-11-08 11:23:27.106 [info] Manual login polling iteration
+2025-11-08 11:23:27.306 [info] Manual login polling iteration
+2025-11-08 11:23:27.506 [info] Manual login polling iteration
+2025-11-08 11:23:27.707 [info] Manual login polling iteration
+2025-11-08 11:23:27.905 [info] Manual login polling iteration
+2025-11-08 11:23:28.109 [info] Manual login polling iteration
+2025-11-08 11:23:28.306 [info] Manual login polling iteration
+2025-11-08 11:23:28.506 [info] Manual login polling iteration
+2025-11-08 11:23:28.705 [info] Manual login polling iteration
+2025-11-08 11:23:28.906 [info] Manual login polling iteration
+2025-11-08 11:23:29.106 [info] Manual login polling iteration
+2025-11-08 11:23:29.305 [info] Manual login polling iteration
+2025-11-08 11:23:29.506 [info] Manual login polling iteration
+2025-11-08 11:23:29.557 [info] Starting polling for manual login link
+2025-11-08 11:23:29.757 [info] Manual login polling iteration
+2025-11-08 11:23:29.958 [info] Manual login polling iteration
+2025-11-08 11:23:30.157 [info] Manual login polling iteration
+2025-11-08 11:23:30.357 [info] Manual login polling iteration
+2025-11-08 11:23:30.557 [info] Manual login polling iteration
+2025-11-08 11:23:30.758 [info] Manual login polling iteration
+2025-11-08 11:23:30.957 [info] Manual login polling iteration
+2025-11-08 11:23:31.157 [info] Manual login polling iteration
+2025-11-08 11:23:31.358 [info] Manual login polling iteration
+2025-11-08 11:23:31.557 [info] Manual login polling iteration
+2025-11-08 11:23:31.757 [info] Manual login polling iteration
+2025-11-08 11:23:31.958 [info] Manual login polling iteration
+2025-11-08 11:23:32.157 [info] Manual login polling iteration
+2025-11-08 11:23:32.358 [info] Manual login polling iteration
+2025-11-08 11:23:32.557 [info] Manual login polling iteration
+2025-11-08 11:23:32.757 [info] Manual login polling iteration
+2025-11-08 11:23:32.957 [info] Manual login polling iteration
+2025-11-08 11:23:33.157 [info] Manual login polling iteration
+2025-11-08 11:23:33.377 [info] Manual login polling iteration
+2025-11-08 11:23:33.557 [info] Manual login polling iteration
+2025-11-08 11:23:33.757 [info] Manual login polling iteration
+2025-11-08 11:23:33.957 [info] Manual login polling iteration
+2025-11-08 11:23:34.157 [info] Manual login polling iteration
+2025-11-08 11:23:34.362 [info] Manual login polling iteration
+2025-11-08 11:23:34.557 [info] Manual login polling iteration
+2025-11-08 11:23:41.552 [error] command 'workbench.action.installCommandLine' not found: Error: command 'workbench.action.installCommandLine' not found
+    at yGr._tryExecuteCommand (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:5585:2552)
+    at yGr.executeCommand (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:5585:2160)
+    at async I (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7503:11159) command 'workbench.action.installCommandLine' not found
+2025-11-08 11:23:44.880 [error] command 'workbench.action.installCommandLine' not found: Error: command 'workbench.action.installCommandLine' not found
+    at yGr._tryExecuteCommand (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:5585:2552)
+    at yGr.executeCommand (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:5585:2160)
+    at async I (vscode-file://vscode-app/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:7503:11159) command 'workbench.action.installCommandLine' not found

@@ -1,0 +1,11 @@
+2025-11-08 11:22:53.140 [error] Error getting repo info: Failed to execute git
+2025-11-08 11:22:53.140 [error] Error: Failed to execute git
+	at t.Git._exec (/usr/share/cursor/resources/app/extensions/git/dist/main.js:2:34772)
+	at async t.Git.exec (/usr/share/cursor/resources/app/extensions/git/dist/main.js:2:33895)
+	at async t.GitProvider.executeGitCommandStable (/usr/share/cursor/resources/app/extensions/cursor-retrieval/dist/main.js:2:1337453)
+	at async t.GitProvider.getRepoInfo (/usr/share/cursor/resources/app/extensions/cursor-retrieval/dist/main.js:2:1313405)
+2025-11-08 11:22:53.362 [error] accessToken is undefined. User is not logged in. We shouldn't do any indexing.
+2025-11-08 11:23:33.366 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-11-08 11:23:33.366 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-11-08 11:23:33.366 [error] NoWorkspaceUriError
+2025-11-08 11:32:51.328 [error] Error getting user commits: Failed to execute git

@@ -1,0 +1,62 @@
+2025-11-09 01:49:53.115 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-11-09 01:49:53.115 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-11-09 01:49:53.115 [info] Using existing keys for an index
+2025-11-09 01:49:53.115 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-11-09 01:49:53.294 [info] Using existing keys for an index
+2025-11-09 01:49:53.294 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-11-09 01:49:53.297 [info] Starting RepoIndexWatcher for repo: 98b6eacc-1b24-418c-a02e-2c627ac70aef, owner: auth0|user_01K33VZR5587ZXQ8E9HJ47EMXC
+2025-11-09 01:49:53.297 [info] Doing a startup handshake.
+2025-11-09 01:49:53.348 [info] Finished computing merkle tree in 25.09691500000008 ms.
+2025-11-09 01:49:53.349 [info] Doing the initial handshake with hash: 0b8556330b6275aef93e71a6209974c1e1ea47add635d2f275fd66c1f6522293
+2025-11-09 01:49:53.355 [info] Computed simhash vector of length: 256
+2025-11-09 01:49:53.355 [info] Path key hash: dcbb9c601f001e7218fec472b388c6c64a140ebc66a7fca237945cb7f7f5a568
+2025-11-09 01:49:53.355 [info] Handshake start
+2025-11-09 01:49:54.044 [info] Handshake timing: 691.9002639999999, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"b6954772-d3c1-4909-a664-ce6b57dad08a","status":"STATUS_OUT_OF_SYNC","copyTaskHandle":""}]}
+2025-11-09 01:49:54.045 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"b6954772-d3c1-4909-a664-ce6b57dad08a","status":"STATUS_OUT_OF_SYNC","copyTaskHandle":""}]}
+2025-11-09 01:49:54.045 [info] Starting fast remote sync.
+2025-11-09 01:49:54.045 [info] Total num embeddable files: 509
+2025-11-09 01:49:54.046 [info] Root hash: 0b8556330b6275aef93e71a6209974c1e1ea47add635d2f275fd66c1f6522293
+2025-11-09 01:49:54.046 [info] In the out of sync case.
+2025-11-09 01:49:54.047 [info] Waiting on semaphore to be released 1
+2025-11-09 01:49:54.247 [info] Waiting on semaphore to be released 1
+2025-11-09 01:49:54.447 [info] Waiting on semaphore to be released 1
+2025-11-09 01:49:54.649 [info] Waiting on semaphore to be released 1
+2025-11-09 01:49:54.851 [info] Waiting on semaphore to be released 1
+2025-11-09 01:49:55.048 [info] setting numJobsToGo to 23
+2025-11-09 01:49:55.048 [info] [startSync]: numJobs: 23
+2025-11-09 01:49:55.049 [info] Uploading 23 files.
+2025-11-09 01:49:55.052 [info] Total number of files to embed: 509
+2025-11-09 01:49:55.052 [info] Not aborted
+2025-11-09 01:49:55.052 [info] Starting while loop.
+2025-11-09 01:49:55.068 [info] syncing batch of 2 files and 9071 bytes
+2025-11-09 01:49:55.631 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/agent.response.contract.ts
+2025-11-09 01:49:55.631 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/agentConfig.response.contract.ts
+2025-11-09 01:49:55.637 [info] syncing batch of 4 files and 16754 bytes
+2025-11-09 01:49:56.639 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/audit.response.contract.ts
+2025-11-09 01:49:56.639 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/azure.blob.storage.response.contract.ts
+2025-11-09 01:49:56.640 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/azure.key.vault.response.contract.ts
+2025-11-09 01:49:56.640 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/azure.queue.storage.response.contract.ts
+2025-11-09 01:49:56.647 [info] syncing batch of 8 files and 47767 bytes
+2025-11-09 01:49:57.720 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/brainlake.response.contract.ts
+2025-11-09 01:49:57.720 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/chat.response.contract.ts
+2025-11-09 01:49:57.720 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/chatTracing.response.contract.ts
+2025-11-09 01:49:57.721 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/datasource.response.contract.ts
+2025-11-09 01:49:57.721 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/datasource.training.contract.ts
+2025-11-09 01:49:57.721 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/department.response.contract.ts
+2025-11-09 01:49:57.721 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/favorites.response.contract.ts
+2025-11-09 01:49:57.721 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/file.response.contract.ts
+2025-11-09 01:49:57.728 [info] syncing batch of 9 files and 30541 bytes
+2025-11-09 01:49:58.708 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/folder.response.contract.ts
+2025-11-09 01:49:58.708 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/login.response.contract.ts
+2025-11-09 01:49:58.708 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/prompt.response.contract.ts
+2025-11-09 01:49:58.708 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/prompt.sync.response.contract.ts
+2025-11-09 01:49:58.708 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/promptGallery.response.contract.ts
+2025-11-09 01:49:58.708 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/report.response.contract.ts
+2025-11-09 01:49:58.708 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/token.response.contract.ts
+2025-11-09 01:49:58.708 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/upload.respose.contract.ts
+2025-11-09 01:49:58.709 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/contracts/responses/user.response.contract.ts
+2025-11-09 01:49:58.891 [info] Finishing sync (hasUpdates: true, isErr: false)
+2025-11-09 01:49:59.249 [info] Finished indexing repository.
+2025-11-09 01:49:59.249 [info] Indexing job successfully done or aborted.
+2025-11-09 01:50:42.027 [info] multiCodebaseIndexingJob dispose
+2025-11-09 01:50:42.027 [info] Aborting indexing job.

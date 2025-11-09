@@ -1,0 +1,7 @@
+[Colors:Window]
+Text=255,255,255
+WindowText=255,255,255
+ForegroundNormal=255,255,255
+
+[Colors:View]
+ViewTextColor=255,255,255

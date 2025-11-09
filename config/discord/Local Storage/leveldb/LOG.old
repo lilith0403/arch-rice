@@ -1,0 +1,11 @@
+2025/11/08-20:53:36.124 288d Creating DB /home/nisio/.config/discord/Local Storage/leveldb since it was missing.
+2025/11/08-20:53:36.361 288d Reusing MANIFEST /home/nisio/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2025/11/08-20:56:43.239 25fe Level-0 table #5: started
+2025/11/08-20:56:43.354 25fe Level-0 table #5: 2656023 bytes OK
+2025/11/08-20:56:43.386 25fe Delete type=0 #3
+2025/11/08-21:06:43.239 2600 Level-0 table #7: started
+2025/11/08-21:06:43.267 2600 Level-0 table #7: 41492 bytes OK
+2025/11/08-21:06:43.301 2600 Delete type=0 #4
+2025/11/08-21:18:43.240 25fe Level-0 table #9: started
+2025/11/08-21:18:43.320 25fe Level-0 table #9: 25791 bytes OK
+2025/11/08-21:18:43.402 25fe Delete type=0 #6

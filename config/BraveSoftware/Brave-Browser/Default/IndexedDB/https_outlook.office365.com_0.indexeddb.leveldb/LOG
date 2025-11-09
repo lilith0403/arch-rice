@@ -1,0 +1,10 @@
+2025/11/07-20:41:07.763 1147e Creating DB /home/nisio/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_outlook.office365.com_0.indexeddb.leveldb since it was missing.
+2025/11/07-20:41:07.866 1147e Reusing MANIFEST /home/nisio/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_outlook.office365.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/11/07-20:41:08.026 1147c Level-0 table #5: started
+2025/11/07-20:41:08.068 1147c Level-0 table #5: 578 bytes OK
+2025/11/07-20:41:08.117 1147c Delete type=0 #3
+2025/11/07-20:41:08.117 1147c Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/07-20:41:08.478 1148b Level-0 table #7: started
+2025/11/07-20:41:08.512 1148b Level-0 table #7: 549 bytes OK
+2025/11/07-20:41:08.542 1148b Delete type=0 #4
+2025/11/07-20:41:08.542 11489 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

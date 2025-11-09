@@ -1,0 +1,6 @@
+2025-11-09 01:21:26.934 [info] updateURL https://api2.cursor.sh/updates/api/update/linux-x64/cursor/2.0.69/d071940ab09ce92b3a1b864d6371c125cede2f6d8b9a1f819c3aa2e7900a23f9/stable
+2025-11-09 01:21:26.934 [info] update#setState idle
+2025-11-09 01:21:34.150 [warning] [BrowserViewMainService] Cannot execute JavaScript: browser view not created for window 1
+2025-11-09 01:21:56.936 [info] update#setState checking for updates
+2025-11-09 01:21:57.095 [info] update#setState idle
+2025-11-09 01:22:30.901 [warning] TracingService: dropping unsupported envelope

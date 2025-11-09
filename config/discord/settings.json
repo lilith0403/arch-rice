@@ -1,0 +1,14 @@
+{
+  "BACKGROUND_COLOR": "#000000",
+  "offloadAdmControls": true,
+  "enableHardwareAcceleration": true,
+  "chromiumSwitches": {},
+  "IS_MAXIMIZED": false,
+  "IS_MINIMIZED": false,
+  "WINDOW_BOUNDS": {
+    "x": 967,
+    "y": 52,
+    "width": 941,
+    "height": 1016
+  }
+}

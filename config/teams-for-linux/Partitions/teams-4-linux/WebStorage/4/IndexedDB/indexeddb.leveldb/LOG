@@ -1,0 +1,6 @@
+2025/11/09-01:55:15.389 2943 Creating DB /home/nisio/.config/teams-for-linux/Partitions/teams-4-linux/WebStorage/4/IndexedDB/indexeddb.leveldb since it was missing.
+2025/11/09-01:55:15.473 2943 Reusing MANIFEST /home/nisio/.config/teams-for-linux/Partitions/teams-4-linux/WebStorage/4/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/11/09-01:55:15.599 2942 Level-0 table #5: started
+2025/11/09-01:55:15.633 2942 Level-0 table #5: 570 bytes OK
+2025/11/09-01:55:15.661 2942 Delete type=0 #3
+2025/11/09-01:55:15.661 2942 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

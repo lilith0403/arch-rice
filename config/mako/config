@@ -1,0 +1,30 @@
+# Mako Configuration (Catppuccin Mocha)
+
+# Comportamento
+default-timeout=5000
+format=<icon> <b>%s</b>\n%b
+# Posição (Canto superior direito)
+output=DP-1
+layer=overlay
+anchor=top-right
+margin=10
+padding=10
+width=350
+
+# Cores (DEFAULT)
+background-color=#11111b
+border-color=#cba6f7
+text-color=#cdd6f4
+font=JetBrainsMono Nerd Font 10
+
+# Cores para Notificações NORMAIS / IMPORTANTES (Fundo Roxo)
+[urgency=normal]
+background-color=#cba6f7
+border-color=#11111b
+text-color=#11111b
+
+# Cores para Notificações CRÍTICAS (Fundo Vermelho)
+[urgency=critical]
+background-color=#f38ba8
+border-color=#11111b
+text-color=#11111b

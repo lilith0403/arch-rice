@@ -1,0 +1,18 @@
+2025-11-09 01:48:42.088 [error] Failed to check if file sync is enabled for user {}
+2025-11-09 01:48:42.088 [error] Failed to fetch fsConfig File sync is disabled
+2025-11-09 01:48:42.088 [error] Failed to fetch fsConfig File sync is disabled
+2025-11-09 01:48:42.207 [info] [registerEventListeners] Registering event listeners
+2025-11-09 01:48:43.631 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 01:48:43.916 [info] Fetched fsConfig in 284.47584200000074ms
+2025-11-09 01:48:43.916 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 01:48:44.205 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 01:48:44.924 [info] Starting sync of visible tabs
+2025-11-09 01:48:44.924 [info] Synced all visible tabs in 0.29306200000064564ms
+2025-11-09 01:48:44.968 [info] Fetched fsConfig in 763.2378850000005ms
+2025-11-09 01:48:44.968 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 01:48:44.968 [info] File sync enabled status: true
+2025-11-09 01:48:44.968 [info] Starting sync of visible tabs
+2025-11-09 01:48:44.968 [info] Synced all visible tabs in 0.022014999999555585ms
+2025-11-09 01:48:45.211 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 01:48:45.499 [info] Fetched fsConfig in 287.2694300000003ms
+2025-11-09 01:48:45.499 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}

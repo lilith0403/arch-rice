@@ -1,0 +1,72 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "d071940ab09ce92b3a1b864d6371c125cede2f6d8b9a1f819c3aa2e7900a23f9",
+    "telemetry.macMachineId": "d88d6d3ab628638786a1dbf50165404987d2b43b0c417792d3f88bd3933ff454",
+    "telemetry.devDeviceId": "bbb98b22-1ffc-435f-8e3e-de17924bf9fe",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/nisio/Repos/backend.fork"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/nisio/Repos/backend.fork": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/nisio/Repos/backend.fork",
+            "backupPath": "/home/nisio/.config/Cursor/Backups/952188fd06e2f98c899b1578418cfa38",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 633,
+                "height": 520
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1e1e1e",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1e1e1e",
+            "editorBackground": "#1e1e1e",
+            "titleBarBackground": "#505050",
+            "activityBarBackground": "#353535",
+            "sideBarBackground": "#272727",
+            "statusBarBackground": "#505050",
+            "statusBarNoFolderBackground": "#505050"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 0,
+            "sideBarWidth": 170,
+            "auxiliarySideBarWidth": 482,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "auxiliarySideBarWidth": [
+                482,
+                [
+                    "c54e526291ed1b4e9fe7fc83c8910869"
+                ]
+            ]
+        }
+    }
+}

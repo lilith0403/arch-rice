@@ -1,0 +1,55 @@
+2025-11-09 01:52:28.997 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-11-09 01:52:28.997 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-11-09 01:52:28.997 [info] Using existing keys for an index
+2025-11-09 01:52:28.997 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-11-09 01:52:29.133 [info] Using existing keys for an index
+2025-11-09 01:52:29.133 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-11-09 01:52:29.135 [info] Starting RepoIndexWatcher for repo: 98b6eacc-1b24-418c-a02e-2c627ac70aef, owner: auth0|user_01K33VZR5587ZXQ8E9HJ47EMXC
+2025-11-09 01:52:29.135 [info] Setting global status from status tracker: synced
+2025-11-09 01:52:29.135 [info] Doing a startup handshake.
+2025-11-09 01:52:29.191 [info] Finished computing merkle tree in 20.574413000000277 ms.
+2025-11-09 01:52:29.191 [info] Doing the initial handshake with hash: 0b8556330b6275aef93e71a6209974c1e1ea47add635d2f275fd66c1f6522293
+2025-11-09 01:52:29.198 [info] Computed simhash vector of length: 256
+2025-11-09 01:52:29.198 [info] Path key hash: dcbb9c601f001e7218fec472b388c6c64a140ebc66a7fca237945cb7f7f5a568
+2025-11-09 01:52:29.198 [info] Handshake start
+2025-11-09 01:52:29.802 [info] Handshake timing: 605.0406990000001, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"b6954772-d3c1-4909-a664-ce6b57dad08a","status":"STATUS_UP_TO_DATE","copyTaskHandle":""}]}
+2025-11-09 01:52:29.803 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"b6954772-d3c1-4909-a664-ce6b57dad08a","status":"STATUS_UP_TO_DATE","copyTaskHandle":""}]}
+2025-11-09 01:52:29.804 [info] Starting fast remote sync.
+2025-11-09 01:52:29.806 [info] Total num embeddable files: 509
+2025-11-09 01:52:29.809 [info] Root hash: 0b8556330b6275aef93e71a6209974c1e1ea47add635d2f275fd66c1f6522293
+2025-11-09 01:52:29.813 [info] Finishing sync (hasUpdates: false, isErr: false)
+2025-11-09 01:52:29.986 [info] Finished indexing repository.
+2025-11-09 01:52:29.986 [info] Indexing job successfully done or aborted.
+2025-11-09 01:57:36.374 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/home/nisio/Repos/backend.fork/.gitmodules')
+2025-11-09 01:57:56.136 [info] multiCodebaseIndexingJob dispose
+2025-11-09 01:57:56.136 [info] Aborting indexing job.
+2025-11-09 01:57:56.136 [info] Setting global status from status tracker: synced
+2025-11-09 01:57:56.136 [info] Doing a startup handshake.
+2025-11-09 01:57:56.177 [info] Finished computing merkle tree in 39.084479000011925 ms.
+2025-11-09 01:57:56.178 [info] Doing the initial handshake with hash: efc0fc5b40b821223a5727e23b4018b7fb5e21ac1b90aecdac8e2c7623b26140
+2025-11-09 01:57:56.184 [info] Computed simhash vector of length: 256
+2025-11-09 01:57:56.184 [info] Path key hash: dcbb9c601f001e7218fec472b388c6c64a140ebc66a7fca237945cb7f7f5a568
+2025-11-09 01:57:56.184 [info] Handshake start
+2025-11-09 01:58:00.186 [warning] Retrying handshake with timeout 4000. Error:  [deadline_exceeded] the operation timed out
+2025-11-09 01:58:00.186 [info] Handshake start
+2025-11-09 01:58:08.190 [warning] Retrying handshake with timeout 8000. Error:  [deadline_exceeded] the operation timed out
+2025-11-09 01:58:08.190 [info] Handshake start
+2025-11-09 01:58:24.195 [warning] Retrying handshake with timeout 16000. Error:  [deadline_exceeded] the operation timed out
+2025-11-09 01:58:24.195 [info] Handshake start
+2025-11-09 01:58:56.196 [warning] Retrying handshake with timeout 32000. Error:  [deadline_exceeded] the operation timed out
+2025-11-09 01:58:56.196 [info] Handshake start
+2025-11-09 02:00:00.202 [warning] Retrying handshake with timeout 64000. Error:  [deadline_exceeded] the operation timed out
+2025-11-09 02:00:00.202 [info] Handshake start
+2025-11-09 02:00:56.517 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/home/nisio/Repos/backend.fork/.gitmodules')
+2025-11-09 02:01:49.134 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/home/nisio/Repos/backend.fork/.gitmodules')
+2025-11-09 02:02:08.199 [warning] Retrying handshake with timeout 128000. Error:  [deadline_exceeded] the operation timed out
+2025-11-09 02:02:08.199 [error] Handshake failed:
+2025-11-09 02:02:08.200 [error] Error: timeout in handshake with retry
+	at t.RepoClientMultiplexer.tryHandshake (/usr/share/cursor/resources/app/extensions/cursor-retrieval/dist/main.js:2:1905022)
+	at async t.RepoClientMultiplexer.handshakeWithRetry (/usr/share/cursor/resources/app/extensions/cursor-retrieval/dist/main.js:2:1899923)
+	at async b.getServerStatus (/usr/share/cursor/resources/app/extensions/cursor-retrieval/dist/main.js:2:195601)
+	at async b.startIndexingRepository (/usr/share/cursor/resources/app/extensions/cursor-retrieval/dist/main.js:2:197289)
+2025-11-09 02:02:08.200 [error] Handshake failed.
+2025-11-09 02:02:08.200 [info] Indexing job successfully done or aborted.
+2025-11-09 02:02:22.520 [info] multiCodebaseIndexingJob dispose
+2025-11-09 02:02:22.520 [info] Aborting indexing job.

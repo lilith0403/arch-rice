@@ -1,0 +1,28 @@
+2025/11/09-01:55:02.615 2943 Reusing MANIFEST /home/nisio/.config/teams-for-linux/Partitions/teams-4-linux/Local Storage/leveldb/MANIFEST-000001
+2025/11/09-01:55:02.616 2943 Recovering log #12
+2025/11/09-01:55:02.647 2943 Level-0 table #15: started
+2025/11/09-01:55:02.803 2943 Level-0 table #15: 62431 bytes OK
+2025/11/09-01:55:02.803 2943 Recovering log #14
+2025/11/09-01:55:02.814 2943 Level-0 table #16: started
+2025/11/09-01:55:02.862 2943 Level-0 table #16: 60956 bytes OK
+2025/11/09-01:55:02.908 2943 Delete type=0 #14
+2025/11/09-01:55:02.908 2943 Delete type=0 #12
+2025/11/09-01:55:02.908 2943 Compacting 5@0 + 1@1 files
+2025/11/09-01:55:03.839 2943 Generated table #18@0: 86 keys, 215346 bytes
+2025/11/09-01:55:03.839 2943 Compacted 5@0 + 1@1 files => 215346 bytes
+2025/11/09-01:55:04.291 2943 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/11/09-01:55:04.327 2943 Delete type=2 #7
+2025/11/09-01:55:04.327 2943 Delete type=2 #16
+2025/11/09-01:55:04.327 2943 Delete type=2 #9
+2025/11/09-01:55:04.327 2943 Delete type=2 #15
+2025/11/09-01:55:04.327 2943 Delete type=2 #11
+2025/11/09-01:55:04.327 2943 Delete type=2 #13
+2025/11/09-01:55:16.134 2943 Level-0 table #20: started
+2025/11/09-01:55:16.184 2943 Level-0 table #20: 121309 bytes OK
+2025/11/09-01:55:16.216 2943 Delete type=0 #17
+2025/11/09-01:56:03.513 2942 Level-0 table #22: started
+2025/11/09-01:56:03.623 2942 Level-0 table #22: 87614 bytes OK
+2025/11/09-01:56:03.653 2942 Delete type=0 #19
+2025/11/09-02:00:31.879 2943 Level-0 table #24: started
+2025/11/09-02:00:31.921 2943 Level-0 table #24: 83588 bytes OK
+2025/11/09-02:00:31.950 2943 Delete type=0 #21

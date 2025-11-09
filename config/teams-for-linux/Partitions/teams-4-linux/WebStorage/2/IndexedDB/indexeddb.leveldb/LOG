@@ -1,0 +1,5 @@
+2025/11/08-20:57:29.094 43ca Creating DB /home/nisio/.config/teams-for-linux/Partitions/teams-4-linux/WebStorage/2/IndexedDB/indexeddb.leveldb since it was missing.
+2025/11/08-20:57:29.179 43ca Reusing MANIFEST /home/nisio/.config/teams-for-linux/Partitions/teams-4-linux/WebStorage/2/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/11/08-20:57:47.366 43cb Level-0 table #5: started
+2025/11/08-20:57:47.460 43cb Level-0 table #5: 1952805 bytes OK
+2025/11/08-20:57:47.514 43cb Delete type=0 #3

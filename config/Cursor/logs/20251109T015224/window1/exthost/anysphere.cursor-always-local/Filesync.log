@@ -1,0 +1,82 @@
+2025-11-09 01:52:28.997 [error] Failed to check if file sync is enabled for user {}
+2025-11-09 01:52:28.997 [error] Failed to fetch fsConfig File sync is disabled
+2025-11-09 01:52:28.997 [error] Failed to fetch fsConfig File sync is disabled
+2025-11-09 01:52:29.129 [info] [registerEventListeners] Registering event listeners
+2025-11-09 01:52:30.538 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 01:52:30.823 [info] Fetched fsConfig in 283.52271199999996ms
+2025-11-09 01:52:30.823 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 01:52:30.966 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 01:52:31.674 [info] Fetched fsConfig in 708.3330319999995ms
+2025-11-09 01:52:31.675 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 01:52:31.675 [info] File sync enabled status: true
+2025-11-09 01:52:31.675 [info] Starting sync of visible tabs
+2025-11-09 01:52:31.675 [info] Synced all visible tabs in 0.20270999999956985ms
+2025-11-09 01:52:31.692 [info] Starting sync of visible tabs
+2025-11-09 01:52:31.692 [info] Synced all visible tabs in 0.1424329999999827ms
+2025-11-09 01:52:31.969 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 01:52:32.245 [info] Fetched fsConfig in 276.2344579999999ms
+2025-11-09 01:52:32.245 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 01:52:34.302 [info] Uploaded file src/models/chat.ts modelVersion=1 in 444.14278000000013ms
+2025-11-09 01:52:34.303 [info] Handled visible editors change in 608.7978560000001ms
+2025-11-09 01:54:44.480 [info] Handled visible editors change in 0.8188190000073519ms
+2025-11-09 01:54:48.681 [info] Handled visible editors change in 1.0425309999845922ms
+2025-11-09 01:55:45.823 [info] Handled visible editors change in 0.5203430000110529ms
+2025-11-09 01:55:45.928 [info] Handled visible editors change in 55.448872999986634ms
+2025-11-09 01:55:55.681 [info] Handled visible editors change in 0.36398100000224076ms
+2025-11-09 01:55:56.162 [info] Uploaded file tsconfig.json modelVersion=1 in 323.23690699998406ms
+2025-11-09 01:55:56.162 [info] Handled visible editors change in 397.5191369999957ms
+2025-11-09 01:57:06.753 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 01:57:07.019 [info] Fetched fsConfig in 265.2306770000141ms
+2025-11-09 01:57:07.019 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 01:57:07.019 [info] File sync enabled status: true
+2025-11-09 01:57:07.019 [info] Starting sync of visible tabs
+2025-11-09 01:57:07.019 [info] Synced all visible tabs in 0.32927300001028925ms
+2025-11-09 01:57:35.744 [info] Synced file tsconfig.json modelVersion=2 in 302.14442299999064ms
+2025-11-09 01:57:36.012 [info] Synced file tsconfig.json modelVersion=2 in 287.9856499999878ms
+2025-11-09 01:57:40.714 [info] Handled visible editors change in 0.39527400000952184ms
+2025-11-09 01:57:40.808 [info] Handled visible editors change in 5.603925000003073ms
+2025-11-09 01:57:57.959 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 01:57:58.224 [info] Fetched fsConfig in 264.80214200000046ms
+2025-11-09 01:57:58.224 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 01:57:58.224 [info] File sync enabled status: true
+2025-11-09 01:57:58.224 [info] Starting sync of visible tabs
+2025-11-09 01:57:58.224 [info] Synced all visible tabs in 0.07445999997435138ms
+2025-11-09 01:59:20.946 [info] Handled visible editors change in 0.5695970000233501ms
+2025-11-09 01:59:21.441 [info] Uploaded file src/contracts/requests/datasource.training.request.contract.ts modelVersion=1 in 283.30051900004037ms
+2025-11-09 01:59:21.442 [info] Handled visible editors change in 390.00677099998575ms
+2025-11-09 01:59:30.428 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 01:59:30.705 [info] Fetched fsConfig in 276.1340569999884ms
+2025-11-09 01:59:30.705 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 01:59:30.705 [info] File sync enabled status: true
+2025-11-09 01:59:30.705 [info] Starting sync of visible tabs
+2025-11-09 01:59:30.705 [info] Synced all visible tabs in 0.12244700000155717ms
+2025-11-09 01:59:34.488 [info] Synced file src/contracts/requests/datasource.training.request.contract.ts modelVersion=3 in 263.25074599997606ms
+2025-11-09 02:00:30.361 [info] Synced file src/contracts/requests/datasource.training.request.contract.ts modelVersion=6 in 278.9657049999805ms
+2025-11-09 02:00:32.185 [info] Synced file src/contracts/requests/datasource.training.request.contract.ts modelVersion=7 in 257.950840000005ms
+2025-11-09 02:00:32.704 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 02:00:32.977 [info] Fetched fsConfig in 272.5227919999743ms
+2025-11-09 02:00:32.977 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 02:00:32.977 [info] File sync enabled status: true
+2025-11-09 02:00:32.977 [info] Starting sync of visible tabs
+2025-11-09 02:00:32.977 [info] Synced all visible tabs in 0.15428800001973286ms
+2025-11-09 02:00:55.863 [info] Synced file src/contracts/requests/datasource.training.request.contract.ts modelVersion=8 in 265.5536500000162ms
+2025-11-09 02:01:01.575 [info] Synced file src/contracts/requests/datasource.training.request.contract.ts modelVersion=10 in 288.1929240000318ms
+2025-11-09 02:01:13.955 [info] Synced file src/contracts/requests/datasource.training.request.contract.ts modelVersion=12 in 261.2962029998889ms
+2025-11-09 02:01:18.971 [info] Synced file src/contracts/requests/datasource.training.request.contract.ts modelVersion=14 in 280.34717700001784ms
+2025-11-09 02:01:31.837 [info] Synced file tsconfig.json modelVersion=3 in 271.17542200000025ms
+2025-11-09 02:01:38.299 [info] Synced file src/contracts/requests/datasource.training.request.contract.ts modelVersion=16 in 269.67188499995973ms
+2025-11-09 02:01:43.263 [info] Synced file src/contracts/requests/datasource.training.request.contract.ts modelVersion=17 in 294.6385640000226ms
+2025-11-09 02:02:09.461 [info] Handled visible editors change in 0.476805999991484ms
+2025-11-09 02:02:09.538 [info] Handled visible editors change in 0.3858069999841973ms
+2025-11-09 02:02:09.540 [info] Handled visible editors change in 0.5181990000419319ms
+2025-11-09 02:02:11.048 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-11-09 02:02:11.316 [info] Fetched fsConfig in 268.2454109999817ms
+2025-11-09 02:02:11.316 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-11-09 02:02:11.316 [info] File sync enabled status: true
+2025-11-09 02:02:11.316 [info] Starting sync of visible tabs
+2025-11-09 02:02:11.316 [info] Synced all visible tabs in 0.11304500000551343ms
+2025-11-09 02:02:20.918 [info] Handled visible editors change in 0.13346100004855543ms
+2025-11-09 02:02:20.922 [info] Handled visible editors change in 0.4079240000573918ms
+2025-11-09 02:02:20.940 [info] Handled visible editors change in 0.7934989999048412ms
+2025-11-09 02:02:21.143 [info] Handled visible editors change in 0.5134519999846816ms
+2025-11-09 02:02:21.161 [info] Handled visible editors change in 0.584586999961175ms

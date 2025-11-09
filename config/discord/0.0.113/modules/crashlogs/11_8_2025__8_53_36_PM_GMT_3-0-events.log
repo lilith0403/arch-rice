@@ -1,0 +1,18 @@
+11/8/2025, 8:53:36 PM GMT-3 0: 
+
+----------------------------------------------
+11/8/2025, 8:53:36 PM GMT-3 1: Discord starting: {"releaseChannel":"stable","version":"0.0.113"}, modulepath: /home/nisio/.config/discord/0.0.113/modules
+11/8/2025, 8:53:36 PM GMT-3 2: ✅ webContents.created web1 "Discord Updater"
+11/8/2025, 8:53:36 PM GMT-3 3: ✅ window.created win1 "Discord Updater"
+11/8/2025, 8:53:36 PM GMT-3 4: ✅ webContents.did-finish-load web1
+11/8/2025, 8:53:43 PM GMT-3 5: ✅ webContents.created web2 ""
+11/8/2025, 8:53:43 PM GMT-3 6: ✅ window.created win2 "Discord"
+11/8/2025, 8:53:44 PM GMT-3 7: ✅ webContents.did-finish-load web2
+11/8/2025, 8:53:45 PM GMT-3 8: window.close win1
+11/8/2025, 8:53:45 PM GMT-3 9: webContents.destroyed web1
+11/8/2025, 8:53:45 PM GMT-3 10: window.closed win1
+11/8/2025, 8:55:29 PM GMT-3 11: window.close win2
+11/8/2025, 9:01:03 PM GMT-3 0: 
+
+----------------------------------------------
+11/8/2025, 9:18:47 PM GMT-3 12: window.close win2

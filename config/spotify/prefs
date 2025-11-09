@@ -1,0 +1,14 @@
+autologin.username="lucca0403"
+autologin.saved_credentials="{\"lucca0403\":[\"lucca0403\",\"2kWEiNe17CjXeXUZ5tsHgSc2JWvZK2wscRNOS3bzLe/aUuFBjsIkEC8Uxhu1okWP5aPGkuGF3cnhRhBmpc7i3Ca71wrVBG736QMM3Noh5eqWpFdKhHTm3++6s6D+RkMM4XpbCokFkkTV94VSQ2C/msWgygmEfxqOjOwKLi12t4VfsxowCvyPxInljnM8/sO2ono7VwzcCe4EQPdHHu7rGZSmW9pOEsLhTG5CduIldKVlN+g5gzTzPret5ZCwRlJj\"]}"
+autologin.canonical_username="lucca0403"
+autologin.blob="2kWEiNe17CjXeXUZ5tsHgSc2JWvZK2wscRNOS3bzLe/aUuFBjsIkEC8Uxhu1okWP5aPGkuGF3cnhRhBmpc7i3Ca71wrVBG736QMM3Noh5eqWpFdKhHTm3++6s6D+RkMM4XpbCokFkkTV94VSQ2C/msWgygmEfxqOjOwKLi12t4VfsxowCvyPxInljnM8/sO2ono7VwzcCe4EQPdHHu7rGZSmW9pOEsLhTG5CduIldKVlN+g5gzTzPret5ZCwRlJj"
+app.window.state.saved=true
+app.window.position.width=1896
+es.send-on-startup=true
+core.clock_delta=0
+app.window.position.x=12
+app.window.position.saved=true
+app.window.position.height=1016
+app.window.position.y=52
+storage.last-location="/home/nisio/.cache/spotify/Storage"
+app.last-launched-version="1.2.74.477.g3be53afe"

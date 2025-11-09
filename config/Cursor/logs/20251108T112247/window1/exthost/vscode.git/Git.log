@@ -1,0 +1,33 @@
+2025-11-08 11:22:53.113 [info] [main] Log level: Info
+2025-11-08 11:22:53.113 [info] [main] Validating found git in: "git"
+2025-11-08 11:22:53.113 [info] [main] Using git "2.51.2" from "git"
+2025-11-08 11:22:53.113 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-08 11:22:53.113 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-08 11:22:53.113 [info] > git config --get remote.origin.url [21ms]
+2025-11-08 11:22:53.535 [info] > git remote get-url --push origin [4ms]
+2025-11-08 11:22:53.535 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:23:01.934 [info] > git config --global user.name [1ms]
+2025-11-08 11:23:01.943 [info] > git config --global user.email [1ms]
+2025-11-08 11:23:01.943 [info] [main] Stored git author name in global state:  <>
+2025-11-08 11:23:33.378 [info] > git remote get-url --push origin [4ms]
+2025-11-08 11:23:33.378 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:23:33.389 [info] > git remote get-url --push origin [3ms]
+2025-11-08 11:23:33.389 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:23:33.746 [info] > git remote get-url --push origin [39ms]
+2025-11-08 11:23:33.746 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:23:33.762 [info] > git remote get-url --push origin [7ms]
+2025-11-08 11:23:33.762 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:23:34.090 [info] > git remote get-url --push origin [36ms]
+2025-11-08 11:23:34.090 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:23:34.294 [info] > git remote get-url --push origin [4ms]
+2025-11-08 11:23:34.294 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:23:34.376 [info] > git remote get-url --push origin [8ms]
+2025-11-08 11:23:34.376 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:23:34.727 [info] > git remote get-url --push origin [125ms]
+2025-11-08 11:23:34.727 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:23:34.923 [info] > git remote get-url --push origin [147ms]
+2025-11-08 11:23:34.923 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-08 11:32:51.311 [info] > git config user.email [1ms]
+2025-11-08 11:32:51.319 [info] > git config user.name [1ms]
+2025-11-08 11:32:51.328 [info] > git log --pretty=format:%H<|ENT|><|RY|>%s<|COM|><|MIT|> -n 10 --author nisio [2ms]
+2025-11-08 11:32:51.328 [info] fatal: not a git repository (or any of the parent directories): .git

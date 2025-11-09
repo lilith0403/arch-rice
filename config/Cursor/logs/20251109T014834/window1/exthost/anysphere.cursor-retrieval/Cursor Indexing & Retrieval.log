@@ -1,0 +1,556 @@
+2025-11-09 01:48:42.088 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-11-09 01:48:42.088 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-11-09 01:48:42.088 [info] Making keys for a new index
+2025-11-09 01:48:42.088 [info] Using the default key from the server for a new index
+2025-11-09 01:48:42.088 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-11-09 01:48:42.233 [info] Using existing keys for an index
+2025-11-09 01:48:42.233 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-11-09 01:48:42.235 [info] Starting RepoIndexWatcher for repo: 98b6eacc-1b24-418c-a02e-2c627ac70aef, owner: auth0|user_01K33VZR5587ZXQ8E9HJ47EMXC
+2025-11-09 01:48:42.235 [info] Doing a startup handshake.
+2025-11-09 01:48:42.734 [info] Finished computing merkle tree in 407.2249160000001 ms.
+2025-11-09 01:48:42.852 [info] Doing the initial handshake with hash: 0b8556330b6275aef93e71a6209974c1e1ea47add635d2f275fd66c1f6522293
+2025-11-09 01:48:42.858 [info] Computed simhash vector of length: 256
+2025-11-09 01:48:42.858 [info] Path key hash: dcbb9c601f001e7218fec472b388c6c64a140ebc66a7fca237945cb7f7f5a568
+2025-11-09 01:48:42.858 [info] Handshake start
+2025-11-09 01:48:42.859 [warning] Error reading high level folder description. Ignoring. Error: ENOENT: no such file or directory, open '/home/nisio/.config/Cursor/User/workspaceStorage/c54e526291ed1b4e9fe7fc83c8910869/anysphere.cursor-retrieval/high_level_folder_description.txt'
+2025-11-09 01:48:44.011 [info] Handshake timing: 1155.761415, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"b6954772-d3c1-4909-a664-ce6b57dad08a","status":"STATUS_EMPTY","copyTaskHandle":""}]}
+2025-11-09 01:48:44.011 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"b6954772-d3c1-4909-a664-ce6b57dad08a","status":"STATUS_EMPTY","copyTaskHandle":""}]}
+2025-11-09 01:48:44.012 [info] Starting fast remote sync.
+2025-11-09 01:48:44.014 [info] Total num embeddable files: 509
+2025-11-09 01:48:44.016 [info] Root hash: 0b8556330b6275aef93e71a6209974c1e1ea47add635d2f275fd66c1f6522293
+2025-11-09 01:48:44.016 [info] Starting repository upload from scratch.
+2025-11-09 01:48:44.019 [info] Uploading 509 files.
+2025-11-09 01:48:44.022 [info] Total number of files to embed: 509
+2025-11-09 01:48:44.022 [info] Not aborted
+2025-11-09 01:48:44.022 [info] Starting while loop.
+2025-11-09 01:48:44.025 [info] syncing batch of 2 files and 1069 bytes
+2025-11-09 01:48:44.534 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./Dockerfile
+2025-11-09 01:48:44.535 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docker-compose.yaml
+2025-11-09 01:48:44.538 [info] syncing batch of 4 files and 1416 bytes
+2025-11-09 01:48:45.542 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./tsconfig.json
+2025-11-09 01:48:45.542 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./.vscode/launch.json
+2025-11-09 01:48:45.542 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./.vscode/extensions.json
+2025-11-09 01:48:45.542 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./.prettierrc
+2025-11-09 01:48:45.544 [info] syncing batch of 8 files and 131377 bytes
+2025-11-09 01:48:46.608 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/interfaces/azuread.service.AzureAdDecodedToken.html
+2025-11-09 01:48:46.609 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/assets/icons.js
+2025-11-09 01:48:46.609 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/assets/highlight.css
+2025-11-09 01:48:46.609 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/assets/hierarchy.js
+2025-11-09 01:48:46.609 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/assets/style.css
+2025-11-09 01:48:46.609 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/assets/search.js
+2025-11-09 01:48:46.609 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/assets/navigation.js
+2025-11-09 01:48:46.610 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/assets/main.js
+2025-11-09 01:48:46.620 [info] syncing batch of 16 files and 83564 bytes
+2025-11-09 01:48:48.316 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/.nojekyll
+2025-11-09 01:48:48.316 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules.html
+2025-11-09 01:48:48.316 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/index.html
+2025-11-09 01:48:48.316 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/.DS_Store
+2025-11-09 01:48:48.317 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/postman/datasources.postman_collection.json
+2025-11-09 01:48:48.317 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./.gitignore
+2025-11-09 01:48:48.317 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./makefile
+2025-11-09 01:48:48.317 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./entrypoint.sh
+2025-11-09 01:48:48.318 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./ms_odbc_debian.sh
+2025-11-09 01:48:48.318 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./nest-cli.json
+2025-11-09 01:48:48.318 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./eslint-plugin-permission-check/require-permission-mapping.js
+2025-11-09 01:48:48.318 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./eslint-plugin-permission-check/index.js
+2025-11-09 01:48:48.318 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/middlewares/http.exception.middleware.ts
+2025-11-09 01:48:48.318 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/middlewares/async.storage.middleware.ts
+2025-11-09 01:48:48.318 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/rbac/roles.enum.ts
+2025-11-09 01:48:48.319 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/rbac/actions.ts
+2025-11-09 01:48:48.335 [info] syncing batch of 20 files and 413021 bytes
+2025-11-09 01:48:48.341 [info] syncing batch of 12 files and 64675 bytes
+2025-11-09 01:48:48.789 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/audit.service.html
+2025-11-09 01:48:48.789 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/user.service.html
+2025-11-09 01:48:48.789 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/brainlake.service.html
+2025-11-09 01:48:48.789 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/announcement.service.html
+2025-11-09 01:48:48.789 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/fabric.service.html
+2025-11-09 01:48:48.789 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/agent.service.html
+2025-11-09 01:48:48.789 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/login.service.html
+2025-11-09 01:48:48.790 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/reports.service.html
+2025-11-09 01:48:48.790 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/current.user.service.html
+2025-11-09 01:48:48.790 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/favorites.service.html
+2025-11-09 01:48:48.790 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/azure.blob.storage.service.html
+2025-11-09 01:48:48.790 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/snowflake.service.html
+2025-11-09 01:48:48.792 [info] syncing batch of 20 files and 524623 bytes
+2025-11-09 01:48:48.794 [info] syncing batch of 4 files and 23898 bytes
+2025-11-09 01:48:50.665 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/attachment.service.ts
+2025-11-09 01:48:50.665 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/mongodb.sync.service.ts
+2025-11-09 01:48:50.665 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/fabric.service.ts
+2025-11-09 01:48:50.665 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/backoffice.service.ts
+2025-11-09 01:48:50.670 [info] syncing batch of 8 files and 71350 bytes
+2025-11-09 01:48:50.826 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/datasource.trainings.service.html
+2025-11-09 01:48:50.826 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/databricks.service.html
+2025-11-09 01:48:50.826 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/azuread.service.html
+2025-11-09 01:48:50.827 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/chat.service.html
+2025-11-09 01:48:50.827 [info] Completed 50 jobs for absoluteDirectoryPath: undefined
+2025-11-09 01:48:50.827 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/azure.queue.storage.service.html
+2025-11-09 01:48:50.827 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/folder.permission.checker.html
+2025-11-09 01:48:50.827 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/folders.service.html
+2025-11-09 01:48:50.827 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/power.bi.service.html
+2025-11-09 01:48:50.827 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/fabric.service.FabricService.html
+2025-11-09 01:48:50.827 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/azure.blob.storage.service.AzureBlobStorageService.html
+2025-11-09 01:48:50.827 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/azure.queue.storage.service.AzureQueueStorageService.html
+2025-11-09 01:48:50.828 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/chat.service.ChatService.html
+2025-11-09 01:48:50.828 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/audit.service.AuditService.html
+2025-11-09 01:48:50.828 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/reports.service.ReportsService.html
+2025-11-09 01:48:50.828 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/favorites.service.FavoritesService.html
+2025-11-09 01:48:50.828 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/datasource.trainings.service.DatasourceTrainingsService.html
+2025-11-09 01:48:50.828 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/power.bi.service.PowerBIService.html
+2025-11-09 01:48:50.828 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/datasource.trainings.service.ts
+2025-11-09 01:48:50.828 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/datasource.service.ts
+2025-11-09 01:48:50.828 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/power.bi.service.ts
+2025-11-09 01:48:50.837 [info] syncing batch of 20 files and 294828 bytes
+2025-11-09 01:48:50.858 [info] syncing batch of 16 files and 467476 bytes
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/rbac/permission-registry.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/interfaces/database/database.connection.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/interfaces/database.connection.interface.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/interceptors/logging.interceptor.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/prompt.sync.service.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/current.user.service.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/login.service.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/folders.service.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/audit.service.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/azure.queue.storage.service.ts
+2025-11-09 01:48:50.902 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/chatContext.service.ts
+2025-11-09 01:48:50.903 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/chat.service.ts
+2025-11-09 01:48:50.903 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/tool.service.ts
+2025-11-09 01:48:50.903 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/datasource.service.html
+2025-11-09 01:48:50.903 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/upload.permission.checker.html
+2025-11-09 01:48:50.903 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/azure.key.vault.service.html
+2025-11-09 01:48:50.903 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/azure.openai.service.html
+2025-11-09 01:48:50.903 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/department.service.html
+2025-11-09 01:48:50.903 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/synapse.service.html
+2025-11-09 01:48:50.903 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/modules/access.token.store.service.html
+2025-11-09 01:48:50.932 [info] syncing batch of 20 files and 183703 bytes
+2025-11-09 01:48:53.480 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/enhanced-metrics.service.ts
+2025-11-09 01:48:53.480 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/snowflake.service.ts
+2025-11-09 01:48:53.481 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/languageModel.service.ts
+2025-11-09 01:48:53.481 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/notification.service.ts
+2025-11-09 01:48:53.481 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/announcement.service.ts
+2025-11-09 01:48:53.482 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/snowflake.service.SnowflakeService.html
+2025-11-09 01:48:53.482 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/user.service.UserService.html
+2025-11-09 01:48:53.482 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/agent.service.AgentService.html
+2025-11-09 01:48:53.482 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/access.token.store.service.AccessTokenStoreService.html
+2025-11-09 01:48:53.482 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/folders.service.FolderService.html
+2025-11-09 01:48:53.483 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/azure.openai.service.AzureOpenAiService.html
+2025-11-09 01:48:53.483 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/folder.permission.checker.FolderPermissionChecker.html
+2025-11-09 01:48:53.483 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/azuread.service.AzureAdService.html
+2025-11-09 01:48:53.483 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/datasource.service.DatasourceService.html
+2025-11-09 01:48:53.483 [info] Completed 100 jobs for absoluteDirectoryPath: undefined
+2025-11-09 01:48:53.483 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/brainlake.service.BrainlakeService.html
+2025-11-09 01:48:53.484 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/department.service.DepartmentService.html
+2025-11-09 01:48:53.502 [info] syncing batch of 16 files and 8218 bytes
+2025-11-09 01:48:53.565 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/prompt.service.ts
+2025-11-09 01:48:53.565 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/folder.permission.checker.ts
+2025-11-09 01:48:53.565 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/mail.service.ts
+2025-11-09 01:48:53.566 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/redshift.service.ts
+2025-11-09 01:48:53.566 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/azure.key.vault.service.ts
+2025-11-09 01:48:53.566 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/token.service.ts
+2025-11-09 01:48:53.566 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/synapse.service.ts
+2025-11-09 01:48:53.566 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/upload.permission.checker.ts
+2025-11-09 01:48:53.570 [info] syncing batch of 8 files and 4411 bytes
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/agentConfig.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/bigQuery.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/powerbiSettings.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/azure.blob.storage.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/membership.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/customer.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/file.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/openai.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/promptGallery.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/azureOpenIa.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/databricks.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/reports.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/datasource.helper.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/access.token.store.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/user.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/assessment.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/brainlake.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/department.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/agent.service.ts
+2025-11-09 01:48:53.722 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/favorites.service.ts
+2025-11-09 01:48:53.725 [info] syncing batch of 20 files and 9069 bytes
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/synapse.service.SynapseService.html
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/azure.key.vault.service.AzureKeyVaultService.html
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/databricks.service.DatabricksService.html
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/login.service.LoginService.html
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/current.user.service.CurrentUserService.html
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/upload.permission.checker.UploadPermissionChecker.html
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/sqlserver.service.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/systemConfig.service.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/chatTracing.service.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/azuread.service.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/services/call.service.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/favorite/created.favorites.event.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/favorite/recent.item.added.event.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/favorite/report.added.favorites.event.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/favorite/folder.added.favorites.event.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/datasourceTrainings/created.datasourceTraining.event.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/datasourceTrainings/deleted.datasourceTraining.event.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/datasourceTrainings/trained.datasourceTraining.event.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/department/updated.department.event.ts
+2025-11-09 01:48:54.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/department/deleted.department.event.ts
+2025-11-09 01:48:54.128 [info] Completed 150 jobs for absoluteDirectoryPath: undefined
+2025-11-09 01:48:54.130 [info] syncing batch of 20 files and 72400 bytes
+2025-11-09 01:48:54.639 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/chat/rated.message.event.ts
+2025-11-09 01:48:54.639 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/chat/deleted.chat.event.ts
+2025-11-09 01:48:54.639 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/chat/created.message.event.ts
+2025-11-09 01:48:54.639 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/datasources/updated.datasource.event.ts
+2025-11-09 01:48:54.639 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/datasources/created.datasource.event.ts
+2025-11-09 01:48:54.639 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/datasources/deleted.datasource.event.ts
+2025-11-09 01:48:54.639 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/base.event.ts
+2025-11-09 01:48:54.640 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/folders/folder.created.event.ts
+2025-11-09 01:48:54.644 [info] syncing batch of 8 files and 21000 bytes
+2025-11-09 01:48:55.127 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/folders/report.removed.event.ts
+2025-11-09 01:48:55.127 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/folders/subFolder.created.event.ts
+2025-11-09 01:48:55.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/folders/report.added.event.ts
+2025-11-09 01:48:55.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/folders/folder.deleted.event.ts
+2025-11-09 01:48:55.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/folders/folder.updated.event.ts
+2025-11-09 01:48:55.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/errors/unauthorized.event.ts
+2025-11-09 01:48:55.128 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/errors/badRequest.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/errors/internalServer.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/errors/httpException.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/errors/notFound.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/errors/conflictException.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/errors/notAcceptable.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/event.list.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/login/refresh.login.user.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/login/login.user.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/languageModel/updated.languageModel.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/languageModel/created.languageModel.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/languageModel/deleted.languageModel.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/agent/updated.agent.event.ts
+2025-11-09 01:48:55.129 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/agent/deleted.agent.event.ts
+2025-11-09 01:48:55.131 [info] syncing batch of 20 files and 51828 bytes
+2025-11-09 01:48:55.635 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/department/created.department.event.ts
+2025-11-09 01:48:55.635 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/datasource/updated.datasource.event.ts
+2025-11-09 01:48:55.635 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/datasource/created.datasource.event.ts
+2025-11-09 01:48:55.635 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/datasource/deleted.datasource.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/user/password.reset.by.admin.user.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/user/created.user.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/user/password.changed.user.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/user/revoked.user.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/user/updated.user.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/user/activated.user.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/prompt/deleted.prompt.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/prompt/created.prompt.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/prompt/updated.prompt.event.ts
+2025-11-09 01:48:55.636 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/chat/created.chat.event.ts
+2025-11-09 01:48:55.637 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/chat/updated.chat.event.ts
+2025-11-09 01:48:55.637 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/chat/flagged.memory.message.event.ts
+2025-11-09 01:48:55.641 [info] syncing batch of 16 files and 85989 bytes
+2025-11-09 01:48:55.772 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/agent/created.agent.event.ts
+2025-11-09 01:48:55.772 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/promptGallery/updated.promptGallery.event.ts
+2025-11-09 01:48:55.772 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/promptGallery/created.promptGallery.event.ts
+2025-11-09 01:48:55.772 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/promptGallery/deleted.promptGallery.event.ts
+2025-11-09 01:48:55.772 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/handlers/recent.item.added.event.handler.ts
+2025-11-09 01:48:55.772 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/handlers/audit.event.handler.ts
+2025-11-09 01:48:55.772 [info] Completed 200 jobs for absoluteDirectoryPath: undefined
+2025-11-09 01:48:55.773 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/events/call/created.call.event.ts
+2025-11-09 01:48:55.773 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/gateways/notification.gateway.ts
+2025-11-09 01:48:55.773 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/guards/internal.auth.guard.ts
+2025-11-09 01:48:55.773 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/guards/decorators/role.decorator.ts
+2025-11-09 01:48:55.773 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/guards/decorators/permission-check.decorator.ts
+2025-11-09 01:48:55.773 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/guards/auth.guard.ts
+2025-11-09 01:48:55.773 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/guards/permission.guard.ts
+2025-11-09 01:48:55.773 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/prompts/chat.prompt.ts
+2025-11-09 01:48:55.774 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/pipes/objectid.validation.pipe.ts
+2025-11-09 01:48:55.774 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/classes/announcement.service.AnnouncementService.html
+2025-11-09 01:48:55.774 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./docs/types/folders.service.FolderOperation.html
+2025-11-09 01:48:55.774 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/pipes/datasource.validation.pipe.ts
+2025-11-09 01:48:55.774 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/pipes/file.validation.pipe.ts
+2025-11-09 01:48:55.774 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/pipes/agent.icon.validation.pipe.ts
+2025-11-09 01:48:55.781 [info] syncing batch of 20 files and 77968 bytes
+2025-11-09 01:48:56.667 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/pipes/utf8sanitizer.pipe.ts
+2025-11-09 01:48:56.667 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/middlewares/http.exception.filter.spec.ts
+2025-11-09 01:48:56.667 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/pipes/languageModel.validation.pipe.ts
+2025-11-09 01:48:56.667 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/helpers/request.helper.ts
+2025-11-09 01:48:56.667 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/helpers/response.helper.ts
+2025-11-09 01:48:56.667 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/health/health.controller.ts
+2025-11-09 01:48:56.667 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/agentConfig.service.spec.ts
+2025-11-09 01:48:56.667 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/power.bi.service.spec.ts
+2025-11-09 01:48:56.668 [info] syncing batch of 8 files and 14607 bytes
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/token.service.spec.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/department.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/azureOpenIa.service.spec.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/snowflake.service.spec.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/chatContext.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/prompt.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/chatTracing.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/file.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/datasourceTraining.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/user.service.spec.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/chatActions.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/powerbisettings.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/tool.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/datasource.service.spec.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/agentConfig.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/notification.service.spec.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/customer.ts
+2025-11-09 01:48:56.809 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/announcement.ts
+2025-11-09 01:48:56.810 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/systemConfig.model.ts
+2025-11-09 01:48:56.810 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/agent.ts
+2025-11-09 01:48:56.811 [info] syncing batch of 20 files and 27198 bytes
+2025-11-09 01:48:57.782 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/attachment.service.spec.ts
+2025-11-09 01:48:57.782 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/chat.ts
+2025-11-09 01:48:57.782 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/favorites.ts
+2025-11-09 01:48:57.782 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/datasource.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/languageModel.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/report.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/login.service.spec.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/folder.ts
+2025-11-09 01:48:57.783 [info] Completed 250 jobs for absoluteDirectoryPath: undefined
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/user.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/audit.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/promptGallery.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/folderPermission.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/folders.permission.checker.spec.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/access.token.store.service.spec.ts
+2025-11-09 01:48:57.783 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/message.ts
+2025-11-09 01:48:57.784 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/azure.key.vault.service.spec.ts
+2025-11-09 01:48:57.789 [info] syncing batch of 16 files and 126358 bytes
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/notification.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/audit.service.spec.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/call.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/assessment.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/databricks.service.spec.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/models/token.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/folders.service.spec.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/department.filter.spec.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/chatTracing.service.spec.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/backoffice.service.spec.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/agent.module.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/mail.service.spec.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/assessment.module.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/audit.module.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/department.module.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/file.module.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/file.service.spec.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/languageModel.module.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/call.module.ts
+2025-11-09 01:48:57.867 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/attachment.module.ts
+2025-11-09 01:48:57.873 [info] syncing batch of 20 files and 92320 bytes
+2025-11-09 01:48:58.016 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/token.module.ts
+2025-11-09 01:48:58.017 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/promptGallery.service.spec.ts
+2025-11-09 01:48:58.017 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/chatContext.module.ts
+2025-11-09 01:48:58.017 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/reports.service.spec.ts
+2025-11-09 01:48:58.017 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/power.bi.module.ts
+2025-11-09 01:48:58.017 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/enhanced-metrics.service.spec.ts
+2025-11-09 01:48:58.017 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/upload.permission.checker.spec.ts
+2025-11-09 01:48:58.017 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/storage/async.storage.ts
+2025-11-09 01:48:58.017 [info] syncing batch of 8 files and 16029 bytes
+2025-11-09 01:49:00.061 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/events/languageModel/created.languageModel.event.spec.ts
+2025-11-09 01:49:00.061 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/events/languageModel/updated.languageModel.event.spec.ts
+2025-11-09 01:49:00.062 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/events/languageModel/deleted.languageModel.event.spec.ts
+2025-11-09 01:49:00.062 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/infra/decorators/retry.decorator.ts
+2025-11-09 01:49:00.062 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/infra/mongoose.track.operation.ts
+2025-11-09 01:49:00.062 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/infra/TransactionManager.ts
+2025-11-09 01:49:00.062 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/guards/auth.guard.spec.ts
+2025-11-09 01:49:00.062 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/infra/telemetry.ts
+2025-11-09 01:49:00.071 [info] syncing batch of 8 files and 33065 bytes
+2025-11-09 01:49:00.219 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/current.user.service.spec.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/mongo.sync.service.spec.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/shared/mongodb.sync/factories/mongo.handler.factory.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/brainlake.service.spec.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/shared/mongodb.sync/enums/database.role.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/powerbiSettings.service.spec.ts
+2025-11-09 01:49:00.220 [info] Completed 300 jobs for absoluteDirectoryPath: undefined
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/datasource.trainings.service.spec.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/shared/mongodb.sync/errors/database.errors.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/prompt.sync.service.spec.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/shared/mongodb.sync/interfaces.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/shared/mongodb.sync/handlers/base.handler.ts
+2025-11-09 01:49:00.220 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/agent.service.spec.ts
+2025-11-09 01:49:00.221 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/shared/mongodb.sync/handlers/mongo.handler.ts
+2025-11-09 01:49:00.221 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/favorites.service.spec.ts
+2025-11-09 01:49:00.221 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/fabric.service.spec.ts
+2025-11-09 01:49:00.221 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/synapse.service.spec.ts
+2025-11-09 01:49:00.221 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/shared/mongodb.sync/config/mongo.config.dto.ts
+2025-11-09 01:49:00.221 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/announcement.service.spec.ts
+2025-11-09 01:49:00.221 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/shared/mongodb.sync/config/mongo.config.ts
+2025-11-09 01:49:00.221 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/infra/log.ts
+2025-11-09 01:49:00.226 [info] syncing batch of 20 files and 88215 bytes
+2025-11-09 01:49:00.376 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/chatTracing.module.ts
+2025-11-09 01:49:00.377 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/notification.module.ts
+2025-11-09 01:49:00.377 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/datasource.module.ts
+2025-11-09 01:49:00.377 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/login.module.ts
+2025-11-09 01:49:00.377 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/current.user.module.ts
+2025-11-09 01:49:00.377 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/chat.service.spec.ts
+2025-11-09 01:49:00.377 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/announcement.module.ts
+2025-11-09 01:49:00.377 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/azure.blob.storage.service.spec.ts
+2025-11-09 01:49:00.378 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/membership.module.ts
+2025-11-09 01:49:00.378 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/tool.module.ts
+2025-11-09 01:49:00.378 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/customer.service.spec.ts
+2025-11-09 01:49:00.378 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/home.module.ts
+2025-11-09 01:49:00.378 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/main.ts
+2025-11-09 01:49:00.378 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/languageModel.service.spec.ts
+2025-11-09 01:49:00.378 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/app.module.ts
+2025-11-09 01:49:00.378 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/department.service.spec.ts
+2025-11-09 01:49:00.384 [info] syncing batch of 16 files and 53248 bytes
+2025-11-09 01:49:00.734 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/services/chatContext.service.spec.ts
+2025-11-09 01:49:00.734 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/powerbiSettings.module.ts
+2025-11-09 01:49:00.734 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/azure.blob.storage.module.ts
+2025-11-09 01:49:00.734 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/chat.module.ts
+2025-11-09 01:49:00.734 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/agentConfig.module.ts
+2025-11-09 01:49:00.734 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/datasource.training.module.ts
+2025-11-09 01:49:00.735 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/customer.module.ts
+2025-11-09 01:49:00.735 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/azure-keyvault-init.module.ts
+2025-11-09 01:49:00.735 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/promptGallery.module.ts
+2025-11-09 01:49:00.735 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/prompt.module.ts
+2025-11-09 01:49:00.735 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/backoffice.module.ts
+2025-11-09 01:49:00.735 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/azure.queue.storage.module.ts
+2025-11-09 01:49:00.735 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/systemConfig.module.ts
+2025-11-09 01:49:00.735 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/user.module.ts
+2025-11-09 01:49:00.735 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/mail.module.ts
+2025-11-09 01:49:00.736 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/folder.module.ts
+2025-11-09 01:49:00.736 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/event.module.ts
+2025-11-09 01:49:00.736 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/datasource.shared.module.ts
+2025-11-09 01:49:00.736 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/azure.key.vault.module.ts
+2025-11-09 01:49:00.736 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/modules/favorites.module.ts
+2025-11-09 01:49:00.736 [info] Completed 350 jobs for absoluteDirectoryPath: undefined
+2025-11-09 01:49:00.745 [info] syncing batch of 20 files and 70048 bytes
+2025-11-09 01:49:01.066 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/utils/file.util.ts
+2025-11-09 01:49:01.066 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/folders.test.helper.ts
+2025-11-09 01:49:01.066 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/utils/pagination.utils.ts
+2025-11-09 01:49:01.066 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/prompt.test.helper.ts
+2025-11-09 01:49:01.066 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/message.test.helper.ts
+2025-11-09 01:49:01.066 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/departments.test.helper.ts
+2025-11-09 01:49:01.066 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/agent.test.helper.ts
+2025-11-09 01:49:01.066 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/utils/language.config.ts
+2025-11-09 01:49:01.068 [info] syncing batch of 8 files and 30236 bytes
+2025-11-09 01:49:02.206 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/agentConfig.controller.spec.ts
+2025-11-09 01:49:02.206 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/internal.file.controller.ts
+2025-11-09 01:49:02.206 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/notification.controller.spec.ts
+2025-11-09 01:49:02.207 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/customer.controller.ts
+2025-11-09 01:49:02.207 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/home.controller.ts
+2025-11-09 01:49:02.207 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/chat.controller.spec.ts
+2025-11-09 01:49:02.207 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/power.bi.controller.spec.ts
+2025-11-09 01:49:02.207 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/announcement.controller.spec.ts
+2025-11-09 01:49:02.211 [info] syncing batch of 8 files and 64069 bytes
+2025-11-09 01:49:02.254 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/audit.controller.ts
+2025-11-09 01:49:02.254 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/chatTracing.controller.spec.ts
+2025-11-09 01:49:02.254 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/attachment.controller.ts
+2025-11-09 01:49:02.255 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/department.controller.spec.ts
+2025-11-09 01:49:02.255 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/powerBiSettings.controller.ts
+2025-11-09 01:49:02.255 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/azureBlobStorage.controller.ts
+2025-11-09 01:49:02.256 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/departments.controller.spec.ts
+2025-11-09 01:49:02.256 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/promptGallery.controller.ts
+2025-11-09 01:49:02.256 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/login.controller.spec.ts
+2025-11-09 01:49:02.257 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/power.bi.controller.ts
+2025-11-09 01:49:02.257 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/login.controller.ts
+2025-11-09 01:49:02.257 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/audit.controller.spec.ts
+2025-11-09 01:49:02.258 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/datasource.training.controller.ts
+2025-11-09 01:49:02.258 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/systemConfig.controller.spec.ts
+2025-11-09 01:49:02.258 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/chatTracing.controller.ts
+2025-11-09 01:49:02.259 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/attachment.controller.spec.ts
+2025-11-09 01:49:02.299 [info] syncing batch of 16 files and 46859 bytes
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/announcement.controller.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/email.controller.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/languageModel.controller.spec.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/notification.controller.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/users.controller.spec.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/agentConfig.controller.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/promptGallery.controller.spec.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/systemConfig.controller.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/token.controller.spec.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/azureBlobStorage.controller.spec.ts
+2025-11-09 01:49:02.331 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/agent.controller.ts
+2025-11-09 01:49:02.332 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/email.controller.spec.ts
+2025-11-09 01:49:02.332 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/assessment.controller.ts
+2025-11-09 01:49:02.332 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/internal.datasource.training.controller.ts
+2025-11-09 01:49:02.332 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/prompt.controller.spec.ts
+2025-11-09 01:49:02.332 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/datasource.training.controller.spec.ts
+2025-11-09 01:49:02.332 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/tool.controller.ts
+2025-11-09 01:49:02.332 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/powerBiSettings.controller.spec.ts
+2025-11-09 01:49:02.332 [info] Completed 400 jobs for absoluteDirectoryPath: undefined
+2025-11-09 01:49:02.332 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/file.controller.spec.ts
+2025-11-09 01:49:02.332 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/chat.controller.ts
+2025-11-09 01:49:02.335 [info] syncing batch of 20 files and 93954 bytes
+2025-11-09 01:49:02.424 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/audit.test.helper.ts
+2025-11-09 01:49:02.424 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/language.test.helper.ts
+2025-11-09 01:49:02.424 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/file.test.helper.ts
+2025-11-09 01:49:02.424 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/chat.test.helper.ts
+2025-11-09 01:49:02.424 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/customer.test.helper.ts
+2025-11-09 01:49:02.424 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/login.test.helper.ts
+2025-11-09 01:49:02.424 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/user.test.helper.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/department.test.helper.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/azureKeyVault.test.helper.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/brainlake.test.helper.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/helpers/favorite.test.helper.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/handlers/audit.event.listener.spec.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/datasource.controller.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/chatContext.controller.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/languageModel.controller.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/token.controller.ts
+2025-11-09 01:49:02.425 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/home.controller.spec.ts
+2025-11-09 01:49:02.426 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/agent.controller.spec.ts
+2025-11-09 01:49:02.426 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./src/controllers/users.controller.ts
+2025-11-09 01:49:02.426 [info] Completed job successfully: b6954772-d3c1-4909-a664-ce6b57dad08a ./test/controllers/datasource.controller.spec.ts
+2025-11-09 01:49:02.434 [info] syncing batch of 20 files and 60080 bytes
+2025-11-09 01:49:04.068 [info] multiCodebaseIndexingJob dispose
+2025-11-09 01:49:04.068 [info] Aborting indexing job.
+2025-11-09 01:49:04.072 [warning] Completed job unsuccessfully, will retry: ./test/controllers/favorites.controller.spec.ts error: Bad unexpected error
+2025-11-09 01:49:04.072 [warning] Completed job unsuccessfully, will retry: ./test/controllers/folders.controller.spec.ts error: Bad unexpected error
+2025-11-09 01:49:04.072 [warning] Completed job unsuccessfully, will retry: ./test/controllers/internal.datasource.training.controller.spec.ts error: Bad unexpected error
+2025-11-09 01:49:04.072 [warning] Completed job unsuccessfully, will retry: ./src/controllers/folders.controller.ts error: Bad unexpected error
+2025-11-09 01:49:04.072 [warning] Completed job unsuccessfully, will retry: ./test/controllers/customer.controller.spec.ts error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./Dockerfile-release error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./src/controllers/prompt.controller.ts error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./.eslintrc.js error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./azure-pipelines.yaml error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./src/controllers/file.controller.ts error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./typedoc.json error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./npm error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./src/controllers/favorites.controller.ts error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./tsconfig.build.json error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./README.md error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./src/controllers/department.controller.ts error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./azure-pipelines_back.yml error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./src/config/folder.config.ts error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./.husky/pre-commit error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./.husky/pre-push error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./scripts/check-unmapped-methods-simple.ts error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./package.json error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./src/contracts/responses/power.bi.response.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./src/contracts/responses/training.response.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.073 [warning] Completed job unsuccessfully, will retry: ./src/contracts/base/pagination.dto.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/base/page.dto.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/assessment.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/call.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [info] Completed 450 jobs for absoluteDirectoryPath: undefined
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/home.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/announcement.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/chatTracing.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/folder.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/uploaddashboard.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/user.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/customer.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/prompt.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/datasource.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/datasource.training.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/login.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/agent.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/powerbiSettings.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/attachment.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/agentConfig.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/file.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/department.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/promptGallery.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/prompt.sync.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/languageModel.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/systemConfig.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/token.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/notification.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/chatContext.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/tool.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/audit.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/azure.blob.storage.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/azure.openai.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./src/contracts/requests/chat.request.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.074 [warning] Completed job unsuccessfully, will retry: ./mongodb-keyfile error: Bad unexpected error
+2025-11-09 01:49:04.075 [warning] Completed job unsuccessfully, will retry: ./obf.config.json error: Bad unexpected error
+2025-11-09 01:49:04.075 [warning] Completed job unsuccessfully, will retry: ./jest.config.js error: Bad unexpected error
+2025-11-09 01:49:04.075 [warning] Completed job unsuccessfully, will retry: ./src/contracts/responses/home.response.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.075 [warning] Completed job unsuccessfully, will retry: ./src/contracts/responses/tool.response.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.075 [warning] Completed job unsuccessfully, will retry: ./src/contracts/responses/languageModel.response.contract.ts error: Bad unexpected error
+2025-11-09 01:49:04.075 [warning] Completed job unsuccessfully, will retry: ./src/contracts/responses/call.response.contract.ts error: Bad unexpected error

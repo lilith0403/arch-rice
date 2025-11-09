@@ -1,0 +1,71 @@
+/*
+ * Catppuccin Mocha Colors
+ */
+
+@define-color base   #1e1e2e;
+@define-color crust  #11111b;
+@define-color text     #cdd6f4;
+@define-color blue     #89b4fa;
+@define-color green    #a6e3a1;
+@define-color red      #f38ba8;
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", FontAwesome, sans-serif;
+    font-size: 14px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(30, 30, 46, 0.6);
+    color: @text;
+    border-bottom: 2px solid @crust; /* Borda sutil */
+}
+
+/* Estilo dos Workspaces (Cantos arredondados) */
+#workspaces {
+    padding: 0;
+    margin-left: 8px;
+    margin-right: 8px;
+    background: transparent;
+}
+
+#workspaces button {
+    padding: 0 10px;
+    background: @crust;
+    color: @text;
+    border-radius: 10px; /* Arredonda */
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 3px;
+}
+
+#workspaces button.active {
+    background: @blue;
+    color: @base;
+}
+
+#workspaces button.focused {
+    background: @crust;
+    color: @green;
+}
+
+#workspaces button:hover {
+    background: @blue;
+    color: @base;
+}
+
+/* Estilo para Módulos (Clock, Volume, etc.) */
+#mode, #clock, #battery, #pulseaudio, #network, #tray, #cpu, #memory, #mpris {
+    padding: 0 12px;
+    margin: 5px 3px 5px 3px;
+    color: @text;
+    background: @crust;
+    border-radius: 10px; /* Arredonda */
+}
+
+#pulseaudio.muted {
+    background: @crust;
+    color: @red;
+}

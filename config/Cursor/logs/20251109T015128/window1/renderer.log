@@ -1,0 +1,21 @@
+2025-11-09 01:51:29.898 [warning] Missing property "rpcFileLoggerFolder" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-11-09 01:51:29.903 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-toolsai.datawrangler' wants API proposal 'debugFocus' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-09 01:51:29.903 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.vscode-copilot-data-analysis' wants API proposal 'chatVariableResolver' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-09 01:51:29.903 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.python' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-09 01:51:29.903 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-python-envs' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-09 01:51:29.903 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'chatReadonlyPromptReference' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-09 01:51:29.904 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-azuretools.vscode-azure-github-copilot' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-09 01:51:29.904 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'vscjava.vscode-java-pack' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-09 01:51:29.904 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'chatParticipant' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-09 01:51:29.904 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'languageModels' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-11-09 01:51:30.255 [info] Started local extension host with pid 7607.
+2025-11-09 01:51:31.120 [warning] No search provider registered for scheme: file, waiting
+2025-11-09 01:51:31.554 [info] [LocalProcessExtensionHost] getDefaultShell result: /usr/bin/zsh
+2025-11-09 01:51:31.555 [info] [LocalProcessExtensionHost] Final userTerminalHint: /usr/bin/zsh
+2025-11-09 01:51:31.978 [info] [ShellExec] Created session 853c35e9-a41b-421d-a903-f7bdeafc4723 on LocalProcess host
+2025-11-09 01:51:32.690 [info] [Debug] Registered command palette action: debug.getApplicationProperty
+2025-11-09 01:51:32.690 [info] [Debug] Registered command palette action: debug.logComposer
+2025-11-09 01:51:32.690 [info] [Debug] Registered command palette action: debug.getContextKeyValue
+2025-11-09 01:51:32.721 [info] [Cursor Proclist Polling] Feature disabled by config
+2025-11-09 01:51:33.286 [info] [perf] Render performance baseline is 24ms
+2025-11-09 01:51:46.289 [warning] [backup tracker] suspended, ignoring unregister event file:///home/nisio/Repos/backend.fork/package.json 

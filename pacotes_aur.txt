@@ -1,0 +1,16 @@
+catppuccin-gtk-theme-mocha
+catppuccin-qt5ct-git
+cursor-bin
+grimblast-git
+kvantum-theme-catppuccin-git
+pipes.sh
+swaylock-effects-debug
+teams-for-linux
+teams-for-linux-debug
+ttf-all-the-icons
+tty-clock
+tty-clock-debug
+wlogout
+wlogout-debug
+yay
+yay-debug

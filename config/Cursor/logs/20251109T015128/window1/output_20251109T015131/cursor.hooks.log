@@ -1,0 +1,10 @@
+[2025-11-09T04:51:31.125Z] Initializing Cursor Hooks Service...
+[2025-11-09T04:51:31.126Z] User config path: /home/nisio/.cursor/hooks.json
+[2025-11-09T04:51:31.126Z] Project config path: /home/nisio/Repos/backend.fork/.cursor/hooks.json
+[2025-11-09T04:51:31.126Z] Enterprise config path: file:///etc/cursor/hooks.json
+[2025-11-09T04:51:31.126Z] Reloading hooks configuration...
+[2025-11-09T04:51:31.128Z] No enterprise hooks configuration found
+[2025-11-09T04:51:31.148Z] No user hooks configuration found
+[2025-11-09T04:51:31.148Z] Project hooks disabled (experiment flag not enabled)
+[2025-11-09T04:51:31.149Z] Refreshing team hooks...
+[2025-11-09T04:51:31.149Z] Cursor Hooks Service initialized successfully

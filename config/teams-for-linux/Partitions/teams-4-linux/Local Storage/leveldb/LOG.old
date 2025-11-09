@@ -1,0 +1,19 @@
+2025/11/08-20:55:42.391 43cb Creating DB /home/nisio/.config/teams-for-linux/Partitions/teams-4-linux/Local Storage/leveldb since it was missing.
+2025/11/08-20:55:42.585 43cb Reusing MANIFEST /home/nisio/.config/teams-for-linux/Partitions/teams-4-linux/Local Storage/leveldb/MANIFEST-000001
+2025/11/08-20:57:33.704 43ca Level-0 table #5: started
+2025/11/08-20:57:33.745 43ca Level-0 table #5: 140506 bytes OK
+2025/11/08-20:57:33.780 43ca Delete type=0 #3
+2025/11/08-20:58:21.720 4423 Level-0 table #7: started
+2025/11/08-20:58:21.779 4423 Level-0 table #7: 149785 bytes OK
+2025/11/08-20:58:21.854 4423 Delete type=0 #4
+2025/11/08-20:58:44.696 43cb Level-0 table #9: started
+2025/11/08-20:58:44.805 43cb Level-0 table #9: 94468 bytes OK
+2025/11/08-20:58:44.847 43cb Delete type=0 #6
+2025/11/08-20:59:44.699 43cb Level-0 table #11: started
+2025/11/08-20:59:44.765 43cb Level-0 table #11: 110454 bytes OK
+2025/11/08-20:59:44.798 43cb Delete type=0 #8
+2025/11/08-21:08:25.896 43cb Level-0 table #13: started
+2025/11/08-21:08:25.946 43cb Level-0 table #13: 72607 bytes OK
+2025/11/08-21:08:25.980 43cb Delete type=0 #10
+2025/11/08-21:10:07.395 4428 Level-0 table #15: started
+2025/11/08-21:10:07.501 4428 Level-0 table #15: 62431 bytes OK

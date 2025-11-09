@@ -1,0 +1,9 @@
+2025-11-09 01:49:49.239 [info] updateURL https://api2.cursor.sh/updates/api/update/linux-x64/cursor/2.0.69/d071940ab09ce92b3a1b864d6371c125cede2f6d8b9a1f819c3aa2e7900a23f9/stable
+2025-11-09 01:49:49.239 [info] update#setState idle
+2025-11-09 01:49:52.969 [warning] [BrowserViewMainService] Cannot execute JavaScript: browser view not created for window 1
+2025-11-09 01:50:19.241 [info] update#setState checking for updates
+2025-11-09 01:50:19.406 [info] update#setState idle
+2025-11-09 01:50:42.015 [warning] [BrowserViewMainService] Cannot flush storage data: browser view not created for window 1
+2025-11-09 01:50:42.029 [warning] [BrowserViewMainService] Cannot set visibility: browser view not created for window 1
+2025-11-09 01:50:42.031 [info] Extension host with pid 6866 exited with code: 0, signal: unknown.
+2025-11-09 01:50:42.074 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 6847]: crashed with code 15 and reason 'killed'
