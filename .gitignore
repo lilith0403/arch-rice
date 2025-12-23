@@ -1,0 +1,21 @@
+# --- BLOAT (Caches pesados que matam o Git) ---
+Notion/
+teams-for-linux/
+discord/
+Cursor/
+Postman/
+notion-app-enhanced/
+BraveSoftware/
+google-chrome/
+elecwhat/
+MongoDB\ Compass/
+Docker\ Desktop/
+
+# --- Outros arquivos desnecessários ---
+**/[Cc]ache*/
+**/[Ll]ogs/
+unity3d/
+VirtualBox/
+steamtinkerlaunch/
+libreoffice/
+GitKraken/

@@ -1,0 +1,32 @@
+/* Fundo escuro transparente */
+window {
+    background-color: rgba(12, 12, 12, 0.85);
+}
+
+/* Estilo dos botões */
+button {
+    background-color: #322d4b;
+    border: 3px solid #1e1e2e;
+    border-radius: 30px;
+    margin: 60px; /* Isso centraliza os 4 botões */
+    color: #c8a0ff;
+    font-size: 24px;
+    font-family: "JetBrains Mono Nerd Font", monospace;
+    background-repeat: no-repeat;
+    background-position: center 35%;
+    background-size: 25%;
+}
+
+/* Efeito ao passar o mouse */
+button:focus, button:active, button:hover {
+    background-color: #453a6b;
+    border: 3px solid #c8a0ff;
+    box-shadow: 0 0 20px 5px rgba(200, 160, 255, 0.4);
+    animation: gradient_f 20s ease-in infinite;
+}
+
+/* Ícones (Garante que eles apareçam) */
+#lock { background-image: image(url("/usr/share/wlogout/icons/lock.png")); }
+#suspend { background-image: image(url("/usr/share/wlogout/icons/suspend.png")); }
+#shutdown { background-image: image(url("/usr/share/wlogout/icons/shutdown.png")); }
+#reboot { background-image: image(url("/usr/share/wlogout/icons/reboot.png")); }

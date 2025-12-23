@@ -1,0 +1,27 @@
+{
+ "Week": "2025-12-17",
+ "LastWeek": "",
+ "X": 0.8536655759670679,
+ "Programs": [
+  {
+   "Program": "cmd/go",
+   "Version": "devel",
+   "GoVersion": "devel",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "go/goroot:usr-lib-go": 72,
+    "go/invocations": 72,
+    "go/mode:module": 72,
+    "go/platform/host/linux/major-version:6": 72,
+    "go/platform/host/linux/version:6-17": 72,
+    "go/platform/target/goamd64:v1": 72,
+    "go/platform/target/goarch:amd64": 72,
+    "go/platform/target/goos:linux": 72,
+    "go/subcommand:env": 72
+   },
+   "Stacks": {}
+  }
+ ],
+ "Config": "v0.0.0-0"
+}

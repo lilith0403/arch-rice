@@ -1,0 +1,151 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 40,
+    "spacing": 0, 
+    // Margens zeradas para colar na tela
+    "margin-top": 0,
+    "margin-left": 0,
+    "margin-right": 0,
+
+    "modules-left": [
+        "custom/launcher", 
+        "hyprland/workspaces",
+        "mpris"
+    ],
+    "modules-center": [
+        "hyprland/window"
+    ],
+    "modules-right": [
+        "group/hardware",
+        "pulseaudio",
+        "network",
+        "tray",
+        "custom/updates",
+	"bluetooth", 
+        "clock",
+        "custom/power"
+    ],
+
+    // === Módulos ===
+
+    "custom/launcher": {
+        "format": " ",
+        "on-click": "wofi --show drun",
+        "tooltip": false
+    },
+
+    "group/hardware": {
+        "orientation": "horizontal",
+        "modules": ["cpu", "memory"]
+    },
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "on-click": "activate",
+        "format-icons": {
+            "1": "",  // Firefox
+            "2": "",  // Código
+            "3": "",  // Terminal
+            "4": "",  // Chat
+            "5": "",  // Spotify
+            "default": ""
+        },
+        "sort-by-number": true
+    },
+
+    "hyprland/window": {
+        "format": "{}",
+        "max-length": 40,
+        "separate-inputs": true
+    },
+
+    "cpu": { 
+        "format": " {usage}%", 
+        "tooltip": false,
+        "on-click": "kitty -e btop"
+    },
+    
+    "memory": { 
+        "format": " {}%", 
+        "tooltip": false,
+        "on-click": "kitty -e btop" 
+    },
+
+    "network": {
+        "format-wifi": " ",
+        "format-ethernet": " ",
+        "format-disconnected": " ", 
+        "tooltip-format": "{essid} ({signalStrength}%) | {ipaddr}"
+    },
+
+    "tray": {
+        "icon-size": 18,
+        "spacing": 10
+    },
+
+    "mpris": {
+        "format": "{player_icon} {dynamic}",
+        "format-paused": "{status_icon} <i>{dynamic}</i>",
+        "max-length": 30,
+        "player-icons": { "default": "▶", "spotify": "" },
+        "status-icons": { "paused": "⏸" }
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "",
+        "format-icons": { "default": ["", "", ""] },
+        "on-click": "pavucontrol"
+    },
+
+"bluetooth": {
+    "format": " {status}",
+    "format-disabled": "󰂲", // Mostra só o ícone riscado quando desligado
+    "format-connected": " {device_alias}",
+    "format-connected-battery": " {device_alias} {device_battery_percentage}%",
+    // Ícones para cada estado (precisa de Nerd Fonts)
+    "tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} connected",
+    "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connected\n\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+    "on-click": "blueman-manager" // Ou o gerenciador que vc usa
+},
+
+    "clock": {
+        "format": " {:%H:%M |  %d/%m}",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+                    "mode"          : "year",
+                    "mode-mon-col"  : 3,
+                    "weeks-pos"     : "right",
+                    "on-scroll"     : 1,
+                    "format": {
+                              "months":     "<span color='#ffead3'><b>{}</b></span>",
+                              "days":       "<span color='#ecc6d9'><b>{}</b></span>",
+                              "weeks":      "<span color='#99ffdd'><b>W{}</b></span>",
+                              "today":      "<span color='#ff6699'><b><u>{}</u></b></span>"
+                              }
+                    },
+        "actions":  {
+                    "on-click-right": "mode",
+                    "on-scroll-up": "shift_up",
+                    "on-scroll-down": "shift_down"
+                    }
+    },
+
+    "custom/power": {
+        "format": "⏻",
+        "on-click": "wlogout",
+        "tooltip": false
+    }, 
+
+    "custom/updates": {
+        "format": " {}",      
+        "interval": 3600,       
+        "exec": "checkupdates | wc -l", 
+        "exec-if": "exit 0",    
+        "on-click": "kitty --class float -e yay -Syu", 
+        "signal": 8,
+        "tooltip": false
+    }
+}

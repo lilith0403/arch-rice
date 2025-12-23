@@ -1,0 +1,167 @@
+/* * Catppuccin Mocha Palette 
+ */
+@define-color base   #1e1e2e;
+@define-color crust  #11111b;
+@define-color text   #cdd6f4;
+
+/* Tons escuros para fundos */
+@define-color surface0 #313244;
+@define-color surface1 #45475a;
+
+/* Cores de destaque - AGORA ROXO */
+@define-color mauve     #cba6f7; 
+@define-color red       #f38ba8;
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px; 
+    font-weight: bold;
+}
+
+window#waybar {
+    /* Fundo da barra */
+    background-color: rgba(17, 17, 27, 0.95); 
+    color: @text;
+    /* Sem bordas arredondadas na janela principal para colar no topo */
+    border-bottom: 2px solid @surface0;
+}
+
+/* === WORKSPACES === */
+#workspaces {
+    background: @surface0;
+    margin: 4px;
+    padding: 0px 5px;
+    border-radius: 15px;
+}
+
+#workspaces button {
+    padding: 0px 5px;
+    margin: 4px 3px;
+    border-radius: 15px;
+    color: @mauve; /* Ícones inativos em roxo */
+    transition: all 0.3s ease-in-out;
+}
+
+#workspaces button.active {
+    background-color: @mauve; /* Fundo Roxo no ativo */
+    color: @base; /* Ícone escuro */
+    min-width: 40px;
+    background-size: 400% 400%;
+}
+
+#workspaces button:hover {
+    background-color: @surface1;
+    color: @mauve;
+}
+
+/* === ESTILO GERAL DOS MÓDULOS (Monocromático Roxo) === */
+#mode, #clock, #pulseaudio, #network, #cpu, #memory, #custom-power, #custom-launcher, #tray, #mpris {
+    padding: 0 15px;
+    margin: 6px 3px; /* Margem vertical ajustada */
+    border-radius: 15px;
+    background-color: @surface0; /* Fundo cinza escuro */
+    color: @mauve; /* Texto Roxo */
+    transition: all 0.2s ease;
+}
+
+/* Hover Effects */
+#pulseaudio:hover, #network:hover, #clock:hover, #tray:hover, #cpu:hover, #memory:hover {
+    background-color: @surface1;
+}
+
+/* === CUSTOMIZAÇÕES ESPECÍFICAS === */
+
+/* Lançador (Arch) */
+#custom-launcher {
+    background-color: @mauve;
+    color: @base;
+    margin-right: 10px;
+    margin-left: 5px;
+    padding: 0 12px; 
+    font-size: 18px;
+}
+
+/* Player de Música */
+#mpris {
+    color: @text; /* Texto branco para leitura */
+    background-color: @surface0;
+}
+
+/* Grupo de Hardware (CPU/MEM) */
+#cpu {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    margin-right: 0;
+    padding-right: 8px;
+}
+#memory {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    margin-left: 0;
+    padding-left: 8px;
+    border-left: 1px solid @surface1;
+}
+
+/* Estados Críticos */
+
+#pulseaudio.muted {
+    color: @red;
+}
+
+#network.disconnected {
+    background-color: @surface0;
+    color: @red; /* Ícone vermelho se cair a net */
+}
+
+/* Tray */
+#tray {
+    padding: 0 12px;
+}
+#tray > .needs-attention {
+    color: @red;
+}
+
+/* Botão Power */
+#custom-power {
+    background-color: @red;
+    color: @base;
+    margin-left: 10px;
+    margin-right: 5px;
+}
+#custom-power:hover {
+    background-color: #d20f39; /* Vermelho mais escuro no hover */
+}
+
+tooltip {
+    background: @base;         /* Fundo escuro do tema */
+    border: 1px solid @mauve;  /* Borda roxa fina */
+    border-radius: 10px;       /* Arredondado */
+}
+
+tooltip label {
+    color: @text;              /* Texto claro */
+    padding: 5px;
+}
+
+#bluetooth {
+    /* Dá um respiro nas laterais (o mais importante agora) */
+    padding-left: 10px;
+    padding-right: 10px; 
+    
+    /* Se quiser afastar ele dos módulos vizinhos */
+    margin-right: 5px;
+    
+    /* Aumenta um pouco o ícone se achar que tá ilegível */
+    font-size: 15px; 
+    
+}
+
+#bluetooth.connected {
+    color: #89b4fa; /* Azulzinho destaque quando conectar algo */
+}
+
+#bluetooth.disabled {
+    color: #6c7086; /* Cor mais escura/cinza pra indicar que tá off */
+}

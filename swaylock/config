@@ -1,0 +1,26 @@
+# --- Desativar o Círculo de Status ---
+
+# Círculo (Anel) - Mude o valor de transparência (os dois últimos dígitos) para 00
+ring-color=00000000 
+ring-wrong-color=00000000
+ring-clear-color=00000000
+
+# Fundo do Círculo - Mude o valor de transparência para 00
+inside-color=00000000
+inside-wrong-color=00000000
+inside-clear-color=00000000
+
+# Cor do Texto - Deixe o texto invisível (ou branco se quiser ver onde digitar)
+text-color=00000000 
+text-wrong-color=00000000
+
+# Linha de Contorno - Mude a linha de contorno (se houver)
+line-color=00000000
+line-wrong-color=00000000
+
+# --- Comportamento (Para remover o INDICADOR de Vez) ---
+
+# Adicione esta linha: Desativa o indicador de senha
+indicator-radius=0
+indicator-thickness=0 
+no-unlock-indicator

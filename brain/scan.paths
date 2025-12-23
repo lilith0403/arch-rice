@@ -1,0 +1,39 @@
+# --- Repositórios de Código ---
+# (O filtro "blocklistSubDirs" vai ignorar .git/node_modules/go/pkg/mod dentro deles)
+/home/nisio/Repos
+
+# --- Configs de Shell e Terminal ---
+/home/nisio/.bashrc
+/home/nisio/.zshrc
+/home/nisio/.config/kitty
+/home/nisio/.config/starship.toml
+/home/nisio/.config/fastfetch
+/home/nisio/.gitconfig
+
+# --- Configs do Arch/Hyprland (WM) ---
+/home/nisio/.config/hypr
+/home/nisio/.config/waybar
+/home/nisio/.config/mako
+/home/nisio/.config/swaylock
+/home/nisio/.config/wlogout
+/home/nisio/.config/wofi
+
+# --- Configs de Apps de Terminal ---
+/home/nisio/.config/btop
+/home/nisio/.config/cava
+/home/nisio/.config/trashrc
+
+# --- Configs de Temas (GTK/KDE/Qt) ---
+/home/nisio/.config/gtk-3.0
+/home/nisio/.config/kdeglobals
+/home/nisio/.config/Kvantum
+/home/nisio/.config/qt5ct
+/home/nisio/.config/qt6ct
+/home/nisio/.config/QtProject.conf
+
+# --- Configs do Sistema/Misc ---
+/home/nisio/.config/brain
+/home/nisio/.config/systemd
+/home/nisio/.config/mimeapps.list
+/home/nisio/.config/pavucontrol.ini
+/home/nisio/.config/dolphinrc
